@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 770" width="1400" height="770" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1400" height="770" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">参加を受け付けるまで(onJoin と joinPlayer)</text>
+  <text x="50" y="70" fill="#1F2937" font-size="20" font-weight="bold">変更前</text>
+  <g data-box="変更前:開始">
+    <rect x="50" y="86" width="330" height="40" fill="#F3F4F6" />
+    <text x="215" y="112" fill="#1F2937" text-anchor="middle" font-weight="bold">join を受け取る</text>
+  </g>
+  <path d="M215 126 L215 154" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更前:すでに参加している?">
+    <rect x="50" y="154" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,154 362,154 380,178 362,202 68,202 50,178" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="184" fill="#6B7280" text-anchor="middle">すでに参加している?</text>
+  </g>
+  <path d="M380 178 L440 178" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="170" fill="#6B7280">はい</text>
+  <g data-box="変更前:すでに参加している?:出口">
+    <rect x="440" y="154" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="184" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M215 202 L215 238" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="226" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:結果発表中?">
+    <rect x="50" y="238" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,238 362,238 380,262 362,286 68,286 50,262" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="268" fill="#6B7280" text-anchor="middle">結果発表中?</text>
+  </g>
+  <path d="M380 262 L440 262" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="254" fill="#6B7280">はい</text>
+  <g data-box="変更前:結果発表中?:出口">
+    <rect x="440" y="238" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="268" fill="#6B7280">join_error: closed</text>
+  </g>
+  <path d="M215 286 L215 406" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="394" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:名前を正規化する">
+    <rect x="50" y="406" width="330" height="48" fill="#FFFFFF" stroke="#1F2937" stroke-width="1" />
+    <text x="215" y="436" fill="#1F2937" text-anchor="middle">名前を正規化する</text>
+  </g>
+  <circle cx="28" cy="430" r="12" fill="#1F2937" />
+  <text x="28" y="436" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <path d="M215 454 L215 490" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更前:1〜20文字でない?">
+    <rect x="50" y="490" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,490 362,490 380,514 362,538 68,538 50,514" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="520" fill="#6B7280" text-anchor="middle">1〜20文字でない?</text>
+  </g>
+  <path d="M380 514 L440 514" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="506" fill="#6B7280">はい</text>
+  <g data-box="変更前:1〜20文字でない?:出口">
+    <rect x="440" y="490" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="520" fill="#6B7280">join_error: nickname_invalid</text>
+  </g>
+  <path d="M215 538 L215 574" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="562" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:同じ名前がある?">
+    <rect x="50" y="574" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,574 362,574 380,598 362,622 68,622 50,598" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="604" fill="#6B7280" text-anchor="middle">同じ名前がある?</text>
+  </g>
+  <path d="M380 598 L440 598" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="590" fill="#6B7280">はい</text>
+  <g data-box="変更前:同じ名前がある?:出口">
+    <rect x="440" y="574" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="604" fill="#6B7280">join_error: nickname_taken</text>
+  </g>
+  <path d="M215 622 L215 658" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="646" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:終了">
+    <rect x="50" y="658" width="330" height="48" fill="#F3F4F6" />
+    <text x="215" y="688" fill="#1F2937" text-anchor="middle" font-weight="bold">参加者を追加し joined を返す</text>
+  </g>
+  <text x="750" y="70" fill="#1F2937" font-size="20" font-weight="bold">変更後</text>
+  <g data-box="変更後:開始">
+    <rect x="750" y="86" width="330" height="40" fill="#F3F4F6" />
+    <text x="915" y="112" fill="#1F2937" text-anchor="middle" font-weight="bold">join を受け取る</text>
+  </g>
+  <path d="M915 126 L915 154" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更後:すでに参加している?">
+    <rect x="750" y="154" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,154 1062,154 1080,178 1062,202 768,202 750,178" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="184" fill="#6B7280" text-anchor="middle">すでに参加している?</text>
+  </g>
+  <path d="M1080 178 L1140 178" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="170" fill="#6B7280">はい</text>
+  <g data-box="変更後:すでに参加している?:出口">
+    <rect x="1140" y="154" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="184" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M915 202 L915 238" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="226" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:結果発表中?">
+    <rect x="750" y="238" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,238 1062,238 1080,262 1062,286 768,286 750,262" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="268" fill="#6B7280" text-anchor="middle">結果発表中?</text>
+  </g>
+  <path d="M1080 262 L1140 262" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="254" fill="#6B7280">はい</text>
+  <g data-box="変更後:結果発表中?:出口">
+    <rect x="1140" y="238" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="268" fill="#6B7280">join_error: closed</text>
+  </g>
+  <path d="M915 286 L915 322" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="925" y="310" fill="#1F2937">いいえ</text>
+  <g data-box="変更後:150人以上?">
+    <rect x="750" y="322" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,322 1062,322 1080,346 1062,370 768,370 750,346" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" />
+    <text x="915" y="352" fill="#0F766E" text-anchor="middle">追加: 150人以上?</text>
+  </g>
+  <path d="M1080 346 L1140 346" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="1090" y="338" fill="#1F2937">はい</text>
+  <g data-box="変更後:150人以上?:出口">
+    <rect x="1140" y="322" width="250" height="48" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+    <text x="1152" y="352" fill="#0F766E">join_error: full</text>
+  </g>
+  <circle cx="728" cy="346" r="12" fill="#1F2937" />
+  <text x="728" y="352" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M915 370 L915 406" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="394" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:名前を正規化する">
+    <rect x="750" y="406" width="330" height="48" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+    <text x="915" y="436" fill="#0F766E" text-anchor="middle">変更: 名前を正規化する</text>
+  </g>
+  <circle cx="728" cy="430" r="12" fill="#1F2937" />
+  <text x="728" y="436" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <path d="M915 454 L915 490" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更後:1〜20文字でない?">
+    <rect x="750" y="490" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,490 1062,490 1080,514 1062,538 768,538 750,514" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="520" fill="#6B7280" text-anchor="middle">1〜20文字でない?</text>
+  </g>
+  <path d="M1080 514 L1140 514" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="506" fill="#6B7280">はい</text>
+  <g data-box="変更後:1〜20文字でない?:出口">
+    <rect x="1140" y="490" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="520" fill="#6B7280">join_error: nickname_invalid</text>
+  </g>
+  <path d="M915 538 L915 574" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="562" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:同じ名前がある?">
+    <rect x="750" y="574" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,574 1062,574 1080,598 1062,622 768,622 750,598" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="604" fill="#6B7280" text-anchor="middle">同じ名前がある?</text>
+  </g>
+  <path d="M1080 598 L1140 598" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="590" fill="#6B7280">はい</text>
+  <g data-box="変更後:同じ名前がある?:出口">
+    <rect x="1140" y="574" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="604" fill="#6B7280">join_error: nickname_taken</text>
+  </g>
+  <path d="M915 622 L915 658" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="646" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:終了">
+    <rect x="750" y="658" width="330" height="48" fill="#F3F4F6" />
+    <text x="915" y="688" fill="#1F2937" text-anchor="middle" font-weight="bold">参加者を追加し joined を返す</text>
+  </g>
+  <line x1="708" y1="54" x2="708" y2="706" stroke="#6B7280" stroke-dasharray="2 4" />
+  <path d="M50 740 L100 740" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="110" y="746" fill="#1F2937">変わらない</text>
+  <path d="M230 740 L280 740" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="290" y="746" fill="#1F2937">追加</text>
+  <path d="M362 740 L412 740" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="422" y="746" fill="#1F2937">変更</text>
+  <circle cx="506" cy="740" r="12" fill="#1F2937" />
+  <text x="506" y="746" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="526" y="746" fill="#1F2937">変更点の番号</text>
+</svg>

@@ -1,38 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 830" width="1400" height="830" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
-  <rect x="0" y="0" width="1400" height="830" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1400" height="830" fill="#FFFFFF" />
   <defs>
     <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
     </marker>
     <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
     </marker>
   </defs>
   <text x="30" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図(参加) 変更後</text>
   <g data-box="SessionRoom">
-    <rect x="420" y="60" width="460" height="200" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="420" y="60" width="460" height="200" fill="#FFFFFF" stroke="#1F2937" />
     <text x="432" y="86" fill="#1F2937" font-weight="bold">SessionRoom</text>
     <text x="432" y="110" fill="#1F2937">extends DurableObject&lt;Env&gt;</text>
     <text x="432" y="134" fill="#1F2937">開催回の接続と状態を管理する</text>
-    <line x1="420" y1="148" x2="880" y2="148" stroke="#6B7280"/>
+    <line x1="420" y1="148" x2="880" y2="148" stroke="#6B7280" />
     <text x="432" y="172" fill="#1F2937">+ init(quiz, host?): Promise</text>
     <text x="432" y="196" fill="#0F766E">+ fetch(request): Promise&lt;Response&gt;〔変更〕</text>
     <text x="432" y="220" fill="#0F766E">+ webSocketMessage(ws, raw): void〔変更〕</text>
     <text x="432" y="244" fill="#1F2937">他 14 件</text>
   </g>
   <g data-box="client/guest/GuestScreen.tsx">
-    <rect x="30" y="330" width="290" height="128" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="30" y="330" width="290" height="72" fill="#FFFFFF" stroke="#1F2937" />
     <text x="42" y="356" fill="#1F2937" font-weight="bold">client/guest/GuestScreen.tsx</text>
     <text x="42" y="380" fill="#1F2937">ゲストの画面を切り替える</text>
-    <line x1="30" y1="394" x2="320" y2="394" stroke="#6B7280"/>
-    <text x="42" y="418" fill="#1F2937">+ GuestScreen(props)</text>
-    <text x="42" y="442" fill="#1F2937">他 1 件</text>
-  </g>
+    </g>
   <g data-box="worker/game/state.ts">
-    <rect x="420" y="330" width="460" height="200" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="420" y="330" width="460" height="200" fill="#FFFFFF" stroke="#1F2937" />
     <text x="432" y="356" fill="#1F2937" font-weight="bold">worker/game/state.ts</text>
     <text x="432" y="380" fill="#1F2937">ゲームの状態を次へ進める</text>
-    <line x1="420" y1="394" x2="880" y2="394" stroke="#6B7280"/>
+    <line x1="420" y1="394" x2="880" y2="394" stroke="#6B7280" />
     <text x="432" y="418" fill="#0F766E">+ joinPlayer(s, nickname, ids): Transition〔変更〕</text>
     <text x="432" y="442" fill="#0F766E">+ normalizeNickname(raw): string〔変更〕</text>
     <text x="432" y="466" fill="#1F2937">+ submitAnswer(…): Transition</text>
@@ -40,10 +37,10 @@
     <text x="432" y="514" fill="#1F2937">他 6 件</text>
   </g>
   <g data-box="worker/game/rules.ts">
-    <rect x="970" y="330" width="410" height="224" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="970" y="330" width="410" height="224" fill="#FFFFFF" stroke="#1F2937" />
     <text x="982" y="356" fill="#1F2937" font-weight="bold">worker/game/rules.ts</text>
     <text x="982" y="380" fill="#1F2937">上限などの定数を持つ</text>
-    <line x1="970" y1="394" x2="1380" y2="394" stroke="#6B7280"/>
+    <line x1="970" y1="394" x2="1380" y2="394" stroke="#6B7280" />
     <text x="982" y="418" fill="#1F2937">+ NICKNAME_MIN_LENGTH = 1</text>
     <text x="982" y="442" fill="#1F2937">+ NICKNAME_MAX_LENGTH = 20</text>
     <text x="982" y="466" fill="#1F2937">+ CHOICE_COUNT = 4</text>
@@ -52,50 +49,66 @@
     <text x="982" y="538" fill="#0F766E">+ MAX_MESSAGE_BYTES = 8 * 1024〔追加〕</text>
   </g>
   <g data-box="client/guest/JoinForm.tsx">
-    <rect x="30" y="600" width="290" height="128" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="30" y="600" width="290" height="128" fill="#FFFFFF" stroke="#1F2937" />
     <text x="42" y="626" fill="#1F2937" font-weight="bold">client/guest/JoinForm.tsx</text>
     <text x="42" y="650" fill="#1F2937">参加フォームを表示する</text>
-    <line x1="30" y1="664" x2="320" y2="664" stroke="#6B7280"/>
+    <line x1="30" y1="664" x2="320" y2="664" stroke="#6B7280" />
     <text x="42" y="688" fill="#1F2937">+ JoinForm(props)</text>
     <text x="42" y="712" fill="#0F766E">- JOIN_ERROR_TEXT〔変更〕</text>
   </g>
   <g data-box="shared/types.ts">
-    <rect x="420" y="600" width="460" height="152" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="420" y="600" width="460" height="152" fill="#FFFFFF" stroke="#1F2937" />
     <text x="432" y="626" fill="#1F2937" font-weight="bold">shared/types.ts</text>
     <text x="432" y="650" fill="#1F2937">画面とサーバーで共有する型を持つ</text>
-    <line x1="420" y1="664" x2="880" y2="664" stroke="#6B7280"/>
+    <line x1="420" y1="664" x2="880" y2="664" stroke="#6B7280" />
     <text x="432" y="688" fill="#1F2937">+ ClientMessage</text>
     <text x="432" y="712" fill="#0F766E">+ ServerMessage(join_error は理由4種)〔変更〕</text>
     <text x="432" y="736" fill="#1F2937">他 12 件</text>
   </g>
   <g data-box="worker/game/views.ts">
-    <rect x="970" y="60" width="410" height="176" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="970" y="60" width="410" height="72" fill="#FFFFFF" stroke="#1F2937" />
     <text x="982" y="86" fill="#1F2937" font-weight="bold">worker/game/views.ts</text>
     <text x="982" y="110" fill="#1F2937">状態から各画面の表示を作る</text>
-    <line x1="970" y1="124" x2="1380" y2="124" stroke="#6B7280"/>
-    <text x="982" y="148" fill="#1F2937">+ hostView(s: GameState): HostView</text>
-    <text x="982" y="172" fill="#1F2937">+ screenView(s: GameState): ScreenView</text>
-    <text x="982" y="196" fill="#1F2937">+ guestView(s, playerId): GuestView</text>
-    <text x="982" y="220" fill="#1F2937">他 2 件</text>
-  </g>
+    </g>
   <!-- 依存 -->
-  <path d="M650 260 L650 330" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M650 260 L650 330" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="660" y="300" fill="#1F2937">呼ぶ</text>
-  <path d="M420 220 L370 220 L370 640 L420 640" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M420 220 L370 220 L370 640 L420 640" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="360" y="290" fill="#1F2937" text-anchor="end">型を使う</text>
-  <path d="M880 430 L970 430" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M880 430 L970 430" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="925" y="422" fill="#1F2937" text-anchor="middle">定数</text>
-  <path d="M175 458 L175 600" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M175 402 L175 600" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="185" y="535" fill="#1F2937">呼ぶ</text>
-  <path d="M320 700 L420 700" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M320 700 L420 700" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="370" y="692" fill="#1F2937" text-anchor="middle">間接に使う</text>
-  <path d="M880 120 L970 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M880 120 L970 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="925" y="112" fill="#1F2937" text-anchor="middle">呼ぶ</text>
-  <path d="M970 200 L925 200 L925 360 L880 360" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
-  <text x="935" y="290" fill="#1F2937">呼ぶ</text>
+  <path d="M1175 132 L1175 290 L925 290 L925 360 L880 360" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="935" y="282" fill="#1F2937">呼ぶ</text>
   <!-- 凡例 -->
-  <path d="M30 800 L80 800" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M30 800 L80 800" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="90" y="806" fill="#1F2937">変わらない</text>
-  <path d="M210 800 L260 800" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M210 800 L260 800" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
   <text x="270" y="806" fill="#1F2937">追加・変更</text>
+  <circle cx="834" cy="80" r="12" fill="#1F2937" />
+  <text x="834" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="862" cy="80" r="12" fill="#1F2937" />
+  <text x="862" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="834" cy="350" r="12" fill="#1F2937" />
+  <text x="834" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="862" cy="350" r="12" fill="#1F2937" />
+  <text x="862" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <circle cx="1306" cy="350" r="12" fill="#1F2937" />
+  <text x="1306" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="1334" cy="350" r="12" fill="#1F2937" />
+  <text x="1334" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1362" cy="350" r="12" fill="#1F2937" />
+  <text x="1362" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="302" cy="620" r="12" fill="#1F2937" />
+  <text x="302" y="626" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="862" cy="620" r="12" fill="#1F2937" />
+  <text x="862" y="626" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="390" cy="800" r="12" fill="#1F2937" />
+  <text x="390" y="806" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="410" y="806" fill="#1F2937">変更点の番号</text>
 </svg>

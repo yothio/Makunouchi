@@ -1,65 +1,84 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 550" width="1140" height="550" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
-  <rect x="0" y="0" width="1140" height="550" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1140" height="550" fill="#FFFFFF" />
   <defs>
     <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
     </marker>
     <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
     </marker>
     <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
     </marker>
   </defs>
   <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図(Worker) 変更後</text>
   <g data-box="worker/index">
-    <rect x="20" y="60" width="440" height="128" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="20" y="60" width="440" height="128" fill="#FFFFFF" stroke="#1F2937" />
     <text x="32" y="86" fill="#1F2937" font-weight="bold">worker/index</text>
     <text x="32" y="110" fill="#1F2937">要求を認証して SessionRoom に渡す</text>
-    <line x1="20" y1="124" x2="460" y2="124" stroke="#6B7280"/>
+    <line x1="20" y1="124" x2="460" y2="124" stroke="#6B7280" />
     <text x="32" y="148" fill="#0F766E">+ GET /ws/:sessionId/:role〔変更〕</text>
     <text x="32" y="172" fill="#1F2937">他 7 件</text>
   </g>
   <g data-box="SessionRoom">
-    <rect x="640" y="60" width="480" height="200" fill="#FFFFFF" stroke="#1F2937"/>
+    <rect x="640" y="60" width="480" height="200" fill="#FFFFFF" stroke="#1F2937" />
     <text x="652" y="86" fill="#1F2937" font-weight="bold">SessionRoom</text>
     <text x="652" y="110" fill="#1F2937">extends DurableObject</text>
     <text x="652" y="134" fill="#1F2937">開催回の状態と接続を持つ</text>
-    <line x1="640" y1="148" x2="1120" y2="148" stroke="#6B7280"/>
+    <line x1="640" y1="148" x2="1120" y2="148" stroke="#6B7280" />
     <text x="652" y="172" fill="#0F766E">+ fetch(request: Request): Promise&lt;Response&gt;〔変更〕</text>
     <text x="652" y="196" fill="#1F2937">+ init(quiz, host?): Promise&lt;"created" | "exists"&gt;</text>
     <text x="652" y="220" fill="#1F2937">+ webSocketMessage(ws, raw): void</text>
     <text x="652" y="244" fill="#1F2937">他 14 件</text>
   </g>
   <!-- 依存 -->
-  <path d="M460 120 L640 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M460 120 L640 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="550" y="112" fill="#1F2937" text-anchor="middle">fetch を呼ぶ</text>
   <g data-box="ws-reject">
-    <rect x="20" y="360" width="480" height="104" fill="#CCFBF1" stroke="#1F2937"/>
+    <rect x="20" y="360" width="480" height="104" fill="#CCFBF1" stroke="#1F2937" />
     <text x="32" y="386" fill="#1F2937" font-weight="bold">ws-reject</text>
     <text x="32" y="410" fill="#1F2937">接続を受け入れてから終了コードで閉じる</text>
-    <line x1="20" y1="424" x2="500" y2="424" stroke="#6B7280"/>
+    <line x1="20" y1="424" x2="500" y2="424" stroke="#6B7280" />
     <text x="32" y="448" fill="#0F766E">+ rejectWebSocket(code, reason): Response〔追加〕</text>
   </g>
   <g data-box="ws-close">
-    <rect x="640" y="360" width="480" height="128" fill="#CCFBF1" stroke="#1F2937"/>
+    <rect x="640" y="360" width="480" height="128" fill="#CCFBF1" stroke="#1F2937" />
     <text x="652" y="386" fill="#1F2937" font-weight="bold">ws-close</text>
     <text x="652" y="410" fill="#1F2937">恒久エラーの終了コードを決める</text>
-    <line x1="640" y1="424" x2="1120" y2="424" stroke="#6B7280"/>
+    <line x1="640" y1="424" x2="1120" y2="424" stroke="#6B7280" />
     <text x="652" y="448" fill="#0F766E">+ 終了コード 4404 / 4401〔追加〕</text>
     <text x="652" y="472" fill="#0F766E">+ isPermanentWsClose(code: number): boolean〔追加〕</text>
   </g>
-  <path d="M160 188 L160 360" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M160 188 L160 360" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
   <text x="170" y="300" fill="#0F766E">拒否(追加)</text>
-  <path d="M360 188 L360 260 L550 260 L550 420 L640 420" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M360 188 L360 260 L550 260 L550 420 L640 420" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
   <text x="455" y="252" fill="#0F766E" text-anchor="middle">コードを参照(追加)</text>
-  <path d="M880 260 L880 360" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M880 260 L880 360" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
   <text x="890" y="316" fill="#0F766E">コードを参照(追加)</text>
   <!-- 凡例 -->
-  <path d="M20 520 L70 520" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M20 520 L70 520" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
   <text x="80" y="526" fill="#1F2937">変わらない</text>
-  <path d="M190 520 L240 520" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M190 520 L240 520" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
   <text x="250" y="526" fill="#1F2937">追加・変更</text>
-  <rect x="370" y="510" width="28" height="20" fill="#CCFBF1" stroke="#1F2937"/>
+  <rect x="370" y="510" width="28" height="20" fill="#CCFBF1" stroke="#1F2937" />
   <text x="408" y="526" fill="#1F2937">新しいモジュール</text>
+  <circle cx="414" cy="80" r="12" fill="#1F2937" />
+  <text x="414" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="442" cy="80" r="12" fill="#1F2937" />
+  <text x="442" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1102" cy="80" r="12" fill="#1F2937" />
+  <text x="1102" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="454" cy="380" r="12" fill="#1F2937" />
+  <text x="454" y="386" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="482" cy="380" r="12" fill="#1F2937" />
+  <text x="482" y="386" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1046" cy="380" r="12" fill="#1F2937" />
+  <text x="1046" y="386" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="1074" cy="380" r="12" fill="#1F2937" />
+  <text x="1074" y="386" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1102" cy="380" r="12" fill="#1F2937" />
+  <text x="1102" y="386" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="576" cy="520" r="12" fill="#1F2937" />
+  <text x="576" y="526" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="596" y="526" fill="#1F2937">変更点の番号</text>
 </svg>
