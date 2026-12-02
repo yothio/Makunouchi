@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 772" width="800" height="772" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="800" height="772" fill="#FFFFFF"/>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">接続するとき(軸: OPEN と CONNECTING の接続数)</text>
+  <g data-box="列:200本未満">
+    <rect x="240" y="54" width="260" height="32" fill="#FFFFFF"/>
+    <text x="370" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">200本未満</text>
+  </g>
+  <g data-box="列:200本以上">
+    <rect x="520" y="54" width="260" height="32" fill="#FFFFFF"/>
+    <text x="650" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">200本以上</text>
+  </g>
+  <!-- 変更前 -->
+  <g data-box="行:変更前 画面(ゲスト)">
+    <rect x="12" y="92" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="130" fill="#1F2937" font-weight="bold">変更前 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):200本未満">
+    <rect x="240" y="92" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="118" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="142" fill="#1F2937">参加画面か進行中の画面</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):200本以上">
+    <rect x="520" y="92" width="260" height="64" fill="#FEE2E2"/>
+    <text x="532" y="118" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="532" y="142" fill="#1F2937">参加画面か進行中の画面</text>
+  </g>
+  <g data-box="行:変更前 画面(幹事・投影)">
+    <rect x="12" y="168" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="206" fill="#1F2937" font-weight="bold">変更前 画面(幹事・投影)</text>
+  </g>
+  <g data-box="変更前 画面(幹事・投影):200本未満">
+    <rect x="240" y="168" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="194" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="218" fill="#1F2937">進行中の画面</text>
+  </g>
+  <g data-box="変更前 画面(幹事・投影):200本以上">
+    <rect x="520" y="168" width="260" height="64" fill="#F3F4F6"/>
+    <text x="532" y="206" fill="#1F2937">進行中の画面</text>
+  </g>
+  <g data-box="行:変更前 データ(応答) ゲスト">
+    <rect x="12" y="244" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="270" fill="#1F2937" font-weight="bold">変更前 データ(応答)</text>
+    <text x="20" y="294" fill="#1F2937" font-weight="bold">ゲスト</text>
+  </g>
+  <g data-box="変更前 データ(応答) ゲスト:200本未満">
+    <rect x="240" y="244" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="270" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="294" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <g data-box="変更前 データ(応答) ゲスト:200本以上">
+    <rect x="520" y="244" width="260" height="64" fill="#FEE2E2"/>
+    <text x="532" y="270" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="532" y="294" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <g data-box="行:変更前 データ(応答) 幹事・投影">
+    <rect x="12" y="320" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="346" fill="#1F2937" font-weight="bold">変更前 データ(応答)</text>
+    <text x="20" y="370" fill="#1F2937" font-weight="bold">幹事・投影</text>
+  </g>
+  <g data-box="変更前 データ(応答) 幹事・投影:200本未満">
+    <rect x="240" y="320" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="346" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="370" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <g data-box="変更前 データ(応答) 幹事・投影:200本以上">
+    <rect x="520" y="320" width="260" height="64" fill="#F3F4F6"/>
+    <text x="532" y="358" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <!-- 変更後 -->
+  <g data-box="行:変更後 画面(ゲスト)">
+    <rect x="12" y="412" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="450" fill="#1F2937" font-weight="bold">変更後 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):200本未満">
+    <rect x="240" y="412" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="438" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="462" fill="#1F2937">参加画面か進行中の画面</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):200本以上">
+    <rect x="520" y="412" width="260" height="64" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+    <text x="532" y="450" fill="#1F2937">「再接続中…」で再試行</text>
+  </g>
+  <g data-box="行:変更後 画面(幹事・投影)">
+    <rect x="12" y="488" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="526" fill="#1F2937" font-weight="bold">変更後 画面(幹事・投影)</text>
+  </g>
+  <g data-box="変更後 画面(幹事・投影):200本未満">
+    <rect x="240" y="488" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="514" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="538" fill="#1F2937">進行中の画面</text>
+  </g>
+  <g data-box="変更後 画面(幹事・投影):200本以上">
+    <rect x="520" y="488" width="260" height="64" fill="#F3F4F6"/>
+    <text x="532" y="526" fill="#1F2937">進行中の画面</text>
+  </g>
+  <g data-box="行:変更後 データ(応答) ゲスト">
+    <rect x="12" y="564" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="590" fill="#1F2937" font-weight="bold">変更後 データ(応答)</text>
+    <text x="20" y="614" fill="#1F2937" font-weight="bold">ゲスト</text>
+  </g>
+  <g data-box="変更後 データ(応答) ゲスト:200本未満">
+    <rect x="240" y="564" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="590" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="614" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <g data-box="変更後 データ(応答) ゲスト:200本以上">
+    <rect x="520" y="564" width="260" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3"/>
+    <text x="532" y="590" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="532" y="614" fill="#1F2937">503 で拒否する</text>
+  </g>
+  <g data-box="行:変更後 データ(応答) 幹事・投影">
+    <rect x="12" y="640" width="220" height="64" fill="#FFFFFF"/>
+    <text x="20" y="666" fill="#1F2937" font-weight="bold">変更後 データ(応答)</text>
+    <text x="20" y="690" fill="#1F2937" font-weight="bold">幹事・投影</text>
+  </g>
+  <g data-box="変更後 データ(応答) 幹事・投影:200本未満">
+    <rect x="240" y="640" width="260" height="64" fill="#DCFCE7"/>
+    <text x="252" y="666" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="690" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <g data-box="変更後 データ(応答) 幹事・投影:200本以上">
+    <rect x="520" y="640" width="260" height="64" fill="#F3F4F6"/>
+    <text x="532" y="678" fill="#1F2937">101 で受け付ける</text>
+  </g>
+  <!-- 凡例 -->
+  <rect x="20" y="732" width="28" height="20" fill="#DCFCE7"/>
+  <text x="58" y="748" fill="#1F2937">意図通り</text>
+  <rect x="160" y="732" width="28" height="20" fill="#FEE2E2"/>
+  <text x="198" y="748" fill="#1F2937">食い違い</text>
+  <rect x="300" y="732" width="28" height="20" fill="#F3F4F6"/>
+  <text x="338" y="748" fill="#1F2937">それ以外</text>
+  <rect x="440" y="732" width="28" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3"/>
+  <text x="478" y="748" fill="#1F2937">変更前から内容が変わったセル</text>
+</svg>

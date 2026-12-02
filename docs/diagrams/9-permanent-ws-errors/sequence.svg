@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1676" width="1340" height="1676" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1340" height="1676" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <!-- 変更前 -->
+  <text x="20" y="32" fill="#1F2937" font-size="20" font-weight="bold">変更前</text>
+  <line x1="130" y1="104" x2="130" y2="746" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="400" y1="104" x2="400" y2="746" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="670" y1="104" x2="670" y2="746" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="940" y1="104" x2="940" y2="746" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="1210" y1="104" x2="1210" y2="746" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <g data-box="変更前:利用者">
+    <rect x="15" y="48" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="130" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">利用者</text>
+    <text x="130" y="94" fill="#1F2937" text-anchor="middle">ゲスト・投影・幹事</text>
+  </g>
+  <g data-box="変更前:画面">
+    <rect x="285" y="48" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="400" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">画面</text>
+    <text x="400" y="94" fill="#1F2937" text-anchor="middle">App と useXxxSession</text>
+  </g>
+  <g data-box="変更前:ReconnectingSocket">
+    <rect x="555" y="48" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="670" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">ReconnectingSocket</text>
+    <text x="670" y="94" fill="#1F2937" text-anchor="middle">useLiveSocket 経由</text>
+  </g>
+  <g data-box="変更前:Worker">
+    <rect x="825" y="48" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="940" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">Worker</text>
+    <text x="940" y="94" fill="#1F2937" text-anchor="middle">GET /ws/:id/:role</text>
+  </g>
+  <g data-box="変更前:SessionRoom">
+    <rect x="1095" y="48" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="1210" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">SessionRoom</text>
+    <text x="1210" y="94" fill="#1F2937" text-anchor="middle">Durable Object</text>
+  </g>
+  <g data-box="変更前:帯0">
+    <rect x="20" y="120" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="140" fill="#1F2937" font-weight="bold">画面を開く</text>
+  </g>
+  <path d="M130 188 L400 188" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="265" y="180" fill="#1F2937" text-anchor="middle">URL を開く</text>
+  <path d="M400 228 L670 228" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="220" fill="#1F2937" text-anchor="middle">接続を始める</text>
+  <g data-box="変更前:帯3">
+    <rect x="20" y="268" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="288" fill="#1F2937" font-weight="bold">トークンが不正なとき(投影・幹事)</text>
+  </g>
+  <path d="M670 336 L940 336" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="805" y="328" fill="#1F2937" text-anchor="middle">WebSocket 接続</text>
+  <path d="M940 376 L670 376" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+  <text x="805" y="368" fill="#B91C1C" text-anchor="middle">削除: HTTP 401</text>
+  <path d="M670 416 L400 416" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="408" fill="#1F2937" text-anchor="middle">onStatus(false)</text>
+  <g data-box="変更前:注記7">
+    <rect x="20" y="440" width="520" height="36" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="36" y="464" fill="#B91C1C">食い違い:「再接続中…」のまま、接続を繰り返す</text>
+  </g>
+  <g data-box="変更前:帯8">
+    <rect x="20" y="492" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="512" fill="#1F2937" font-weight="bold">開催回がないとき(ゲスト・投影・幹事)</text>
+  </g>
+  <path d="M670 560 L940 560" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="805" y="552" fill="#1F2937" text-anchor="middle">WebSocket 接続</text>
+  <path d="M940 600 L1210 600" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="1075" y="592" fill="#1F2937" text-anchor="middle">fetch(request)</text>
+  <path d="M1210 640 L670 640" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+  <text x="805" y="632" fill="#B91C1C" text-anchor="middle">削除: HTTP 404</text>
+  <path d="M670 680 L400 680" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="672" fill="#1F2937" text-anchor="middle">onStatus(false)</text>
+  <g data-box="変更前:注記13">
+    <rect x="20" y="704" width="520" height="36" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="36" y="728" fill="#B91C1C">食い違い:「再接続中…」のまま、接続を繰り返す</text>
+  </g>
+  <!-- 変更後 -->
+  <text x="20" y="808" fill="#1F2937" font-size="20" font-weight="bold">変更後</text>
+  <line x1="130" y1="880" x2="130" y2="1610" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="400" y1="880" x2="400" y2="1610" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="670" y1="880" x2="670" y2="1610" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="940" y1="880" x2="940" y2="1610" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="1210" y1="880" x2="1210" y2="1610" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <g data-box="変更後:利用者">
+    <rect x="15" y="824" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="130" y="848" fill="#1F2937" text-anchor="middle" font-weight="bold">利用者</text>
+    <text x="130" y="870" fill="#1F2937" text-anchor="middle">ゲスト・投影・幹事</text>
+  </g>
+  <g data-box="変更後:画面">
+    <rect x="285" y="824" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="400" y="848" fill="#1F2937" text-anchor="middle" font-weight="bold">画面</text>
+    <text x="400" y="870" fill="#1F2937" text-anchor="middle">App と useXxxSession</text>
+  </g>
+  <g data-box="変更後:ReconnectingSocket">
+    <rect x="555" y="824" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="670" y="848" fill="#1F2937" text-anchor="middle" font-weight="bold">ReconnectingSocket</text>
+    <text x="670" y="870" fill="#1F2937" text-anchor="middle">useLiveSocket 経由</text>
+  </g>
+  <g data-box="変更後:Worker">
+    <rect x="825" y="824" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="940" y="848" fill="#1F2937" text-anchor="middle" font-weight="bold">Worker</text>
+    <text x="940" y="870" fill="#1F2937" text-anchor="middle">GET /ws/:id/:role</text>
+  </g>
+  <g data-box="変更後:SessionRoom">
+    <rect x="1095" y="824" width="230" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="1210" y="848" fill="#1F2937" text-anchor="middle" font-weight="bold">SessionRoom</text>
+    <text x="1210" y="870" fill="#1F2937" text-anchor="middle">Durable Object</text>
+  </g>
+  <g data-box="変更後:帯0">
+    <rect x="20" y="896" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="916" fill="#1F2937" font-weight="bold">画面を開く</text>
+  </g>
+  <path d="M130 964 L400 964" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="265" y="956" fill="#1F2937" text-anchor="middle">URL を開く</text>
+  <path d="M400 1004 L670 1004" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="996" fill="#1F2937" text-anchor="middle">接続を始める</text>
+  <g data-box="変更後:帯3">
+    <rect x="20" y="1044" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="1064" fill="#1F2937" font-weight="bold">トークンが不正なとき(投影・幹事)</text>
+  </g>
+  <path d="M670 1112 L940 1112" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="805" y="1104" fill="#1F2937" text-anchor="middle">WebSocket 接続</text>
+  <path d="M940 1152 L670 1152" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="805" y="1144" fill="#0F766E" text-anchor="middle">追加: 101 のあと 4401 で閉じる</text>
+  <path d="M670 1192 L400 1192" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="1184" fill="#1F2937" text-anchor="middle">onStatus(false)</text>
+  <path d="M670 1232 L400 1232" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="535" y="1224" fill="#0F766E" text-anchor="middle">追加: onPermanentClose(4401)</text>
+  <path d="M400 1272 L130 1272" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="265" y="1264" fill="#0F766E" text-anchor="middle">追加: 理由を表示し、再接続しない</text>
+  <g data-box="変更後:帯9">
+    <rect x="20" y="1312" width="1300" height="28" fill="#F3F4F6" />
+    <text x="32" y="1332" fill="#1F2937" font-weight="bold">開催回がないとき(ゲスト・投影・幹事)</text>
+  </g>
+  <path d="M670 1380 L940 1380" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="805" y="1372" fill="#1F2937" text-anchor="middle">WebSocket 接続</text>
+  <path d="M940 1420 L1210 1420" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="1075" y="1412" fill="#0F766E" text-anchor="middle">変更: fetch(request)</text>
+  <path d="M1210 1460 L670 1460" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="805" y="1452" fill="#0F766E" text-anchor="middle">追加: 101 のあと 4404 で閉じる</text>
+  <path d="M670 1500 L400 1500" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="535" y="1492" fill="#1F2937" text-anchor="middle">onStatus(false)</text>
+  <path d="M670 1540 L400 1540" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="535" y="1532" fill="#0F766E" text-anchor="middle">追加: onPermanentClose(4404)</text>
+  <path d="M400 1580 L130 1580" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="265" y="1572" fill="#0F766E" text-anchor="middle">追加: 理由を表示し、再接続しない</text>
+  <!-- 凡例 -->
+  <path d="M20 1644 L70 1644" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="80" y="1650" fill="#1F2937">変わらない</text>
+  <path d="M220 1644 L270 1644" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="280" y="1650" fill="#1F2937">追加</text>
+  <path d="M380 1644 L430 1644" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="440" y="1650" fill="#1F2937">変更</text>
+  <path d="M540 1644 L590 1644" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+  <text x="600" y="1650" fill="#1F2937">削除</text>
+  <rect x="700" y="1632" width="50" height="24" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="760" y="1650" fill="#1F2937">意図との食い違い</text>
+</svg>

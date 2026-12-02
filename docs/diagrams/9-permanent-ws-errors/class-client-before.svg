@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 730" width="1380" height="730" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1380" height="730" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図(クライアント) 変更前</text>
+  <g data-box="GuestApp / ScreenApp / HostApp">
+    <rect x="20" y="60" width="360" height="152" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="32" y="86" fill="#1F2937" font-weight="bold">GuestApp / ScreenApp / HostApp</text>
+    <text x="32" y="110" fill="#1F2937">接続の状態に応じた画面を出す</text>
+    <line x1="20" y1="124" x2="380" y2="124" stroke="#6B7280"/>
+    <text x="32" y="148" fill="#1F2937">+ GuestApp(props): JSX</text>
+    <text x="32" y="172" fill="#1F2937">+ ScreenApp(props): JSX</text>
+    <text x="32" y="196" fill="#1F2937">+ HostApp(props): JSX</text>
+  </g>
+  <g data-box="useGuest / Screen / HostSession">
+    <rect x="480" y="60" width="400" height="152" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="492" y="86" fill="#1F2937" font-weight="bold">useGuest / Screen / HostSession</text>
+    <text x="492" y="110" fill="#1F2937">役割ごとの接続と表示の状態を持つ</text>
+    <line x1="480" y1="124" x2="880" y2="124" stroke="#6B7280"/>
+    <text x="492" y="148" fill="#1F2937">+ useGuestSession(sessionId)</text>
+    <text x="492" y="172" fill="#1F2937">+ useScreenSession(sessionId, token)</text>
+    <text x="492" y="196" fill="#1F2937">+ useHostSession(sessionId, token)</text>
+  </g>
+  <g data-box="use-live-socket">
+    <rect x="980" y="60" width="380" height="128" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="992" y="86" fill="#1F2937" font-weight="bold">use-live-socket</text>
+    <text x="992" y="110" fill="#1F2937">接続を React の状態につなぐ</text>
+    <line x1="980" y1="124" x2="1360" y2="124" stroke="#6B7280"/>
+    <text x="992" y="148" fill="#1F2937">+ useLiveSocket(url, options)</text>
+    <text x="992" y="172" fill="#1F2937">他 1 件</text>
+  </g>
+  <g data-box="reconnecting-socket">
+    <rect x="980" y="320" width="380" height="128" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="992" y="346" fill="#1F2937" font-weight="bold">reconnecting-socket</text>
+    <text x="992" y="370" fill="#1F2937">切れた接続をつなぎ直す</text>
+    <line x1="980" y1="384" x2="1360" y2="384" stroke="#6B7280"/>
+    <text x="992" y="408" fill="#1F2937">+ createReconnectingSocket(opts)</text>
+    <text x="992" y="432" fill="#1F2937">他 1 件</text>
+  </g>
+  <!-- 依存 -->
+  <path d="M380 120 L480 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="430" y="112" fill="#1F2937" text-anchor="middle">使う</text>
+  <path d="M880 120 L980 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="930" y="112" fill="#1F2937" text-anchor="middle">使う</text>
+  <path d="M1170 188 L1170 320" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="1180" y="270" fill="#1F2937">使う</text>
+</svg>

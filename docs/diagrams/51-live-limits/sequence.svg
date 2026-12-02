@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1484" width="1160" height="1484" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1160" height="1484" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <!-- 変更前 -->
+  <text x="20" y="32" fill="#1F2937" font-size="20" font-weight="bold">変更前</text>
+  <line x1="120" y1="104" x2="120" y2="632" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="440" y1="104" x2="440" y2="632" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="1030" y1="104" x2="1030" y2="632" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <g data-box="変更前:ゲスト">
+    <rect x="10" y="48" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="120" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">ゲスト</text>
+    <text x="120" y="94" fill="#1F2937" text-anchor="middle">スマホの参加画面</text>
+  </g>
+  <g data-box="変更前:SessionRoom">
+    <rect x="330" y="48" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="440" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">SessionRoom</text>
+    <text x="440" y="94" fill="#1F2937" text-anchor="middle">Durable Object</text>
+  </g>
+  <g data-box="変更前:game/state.ts">
+    <rect x="920" y="48" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="1030" y="72" fill="#1F2937" text-anchor="middle" font-weight="bold">game/state.ts</text>
+    <text x="1030" y="94" fill="#1F2937" text-anchor="middle">ゲームの状態遷移</text>
+  </g>
+  <g data-box="変更前:接続する">
+    <rect x="20" y="120" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="140" fill="#1F2937" font-weight="bold">接続する</text>
+  </g>
+  <path d="M120 188 L440 188" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="180" fill="#1F2937" text-anchor="middle">GET /ws/:id/guest(index.ts 経由)</text>
+  <path d="M440 228 L120 228" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="220" fill="#1F2937" text-anchor="middle">101、need_join か guest_view</text>
+  <g data-box="変更前:注記 接続数">
+    <rect x="500" y="184" width="490" height="40" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="516" y="210" fill="#B91C1C">食い違い: 同時接続が何本でも受け付ける</text>
+  </g>
+  <g data-box="変更前:メッセージを受け取る">
+    <rect x="20" y="252" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="272" fill="#1F2937" font-weight="bold">メッセージを受け取る</text>
+  </g>
+  <path d="M120 320 L440 320" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="312" fill="#1F2937" text-anchor="middle">メッセージ(join、answer)</text>
+  <path d="M440 344 L480 344 L480 368 L440 368" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="490" y="352" fill="#1F2937">parseClientMessage()</text>
+  <text x="490" y="374" fill="#1F2937">(messages.ts)</text>
+  <g data-box="変更前:注記 サイズ">
+    <rect x="500" y="284" width="490" height="40" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="516" y="310" fill="#B91C1C">食い違い: 大きさを確かめずに JSON を解析する</text>
+  </g>
+  <g data-box="変更前:参加する">
+    <rect x="20" y="392" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="412" fill="#1F2937" font-weight="bold">参加する(join を受け取ったとき)</text>
+  </g>
+  <path d="M440 460 L1030 460" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="590" y="452" fill="#1F2937" text-anchor="middle">joinPlayer()</text>
+  <path d="M1030 480 L1070 480 L1070 512 L1030 512" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="1020" y="502" fill="#1F2937" text-anchor="end">normalizeNickname()</text>
+  <path d="M440 548 L120 548" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="540" fill="#1F2937" text-anchor="middle">成功: joined、guest_view</text>
+  <path d="M440 588 L120 588" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="580" fill="#1F2937" text-anchor="middle">失敗: join_error(理由3種)</text>
+  <g data-box="変更前:注記 人数">
+    <rect x="500" y="528" width="490" height="40" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="516" y="554" fill="#B91C1C">食い違い: 参加人数に上限がない</text>
+  </g>
+  <g data-box="変更前:注記 名前">
+    <rect x="500" y="580" width="490" height="40" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="516" y="606" fill="#B91C1C">食い違い: 見えない文字を残して長さと重複を判定</text>
+  </g>
+  <!-- 変更後 -->
+  <text x="20" y="680" fill="#1F2937" font-size="20" font-weight="bold">変更後</text>
+  <line x1="120" y1="752" x2="120" y2="1420" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="440" y1="752" x2="440" y2="1420" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="740" y1="752" x2="740" y2="1420" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="1030" y1="752" x2="1030" y2="1420" stroke="#6B7280" stroke-width="1" stroke-dasharray="2 4"/>
+  <g data-box="変更後:ゲスト">
+    <rect x="10" y="696" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="120" y="720" fill="#1F2937" text-anchor="middle" font-weight="bold">ゲスト</text>
+    <text x="120" y="742" fill="#1F2937" text-anchor="middle">スマホの参加画面</text>
+  </g>
+  <g data-box="変更後:SessionRoom">
+    <rect x="330" y="696" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="440" y="720" fill="#1F2937" text-anchor="middle" font-weight="bold">SessionRoom</text>
+    <text x="440" y="742" fill="#1F2937" text-anchor="middle">Durable Object</text>
+  </g>
+  <g data-box="変更後:connection-caps.ts">
+    <rect x="630" y="696" width="220" height="56" fill="#CCFBF1" stroke="#1F2937"/>
+    <text x="740" y="720" fill="#1F2937" text-anchor="middle" font-weight="bold">connection-caps.ts</text>
+    <text x="740" y="742" fill="#0F766E" text-anchor="middle">追加: 上限の判定</text>
+  </g>
+  <g data-box="変更後:game/state.ts">
+    <rect x="920" y="696" width="220" height="56" fill="#FFFFFF" stroke="#1F2937"/>
+    <text x="1030" y="720" fill="#1F2937" text-anchor="middle" font-weight="bold">game/state.ts</text>
+    <text x="1030" y="742" fill="#1F2937" text-anchor="middle">ゲームの状態遷移</text>
+  </g>
+  <g data-box="変更後:接続する">
+    <rect x="20" y="768" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="788" fill="#1F2937" font-weight="bold">接続する</text>
+  </g>
+  <path d="M120 836 L440 836" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="828" fill="#1F2937" text-anchor="middle">GET /ws/:id/guest(index.ts 経由)</text>
+  <path d="M440 876 L740 876" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="590" y="868" fill="#0F766E" text-anchor="middle">追加: isGuestAtConnectionCap()</text>
+  <path d="M440 916 L120 916" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="280" y="908" fill="#0F766E" text-anchor="middle">追加: 200本以上: 503 で終わる</text>
+  <path d="M440 956 L120 956" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="948" fill="#1F2937" text-anchor="middle">101、need_join か guest_view</text>
+  <g data-box="変更後:メッセージを受け取る">
+    <rect x="20" y="980" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="1000" fill="#1F2937" font-weight="bold">メッセージを受け取る</text>
+  </g>
+  <path d="M120 1048 L440 1048" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="1040" fill="#1F2937" text-anchor="middle">メッセージ(join、answer)</text>
+  <path d="M440 1088 L740 1088" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="590" y="1080" fill="#0F766E" text-anchor="middle">追加: isInboundMessageTooLarge()</text>
+  <path d="M440 1128 L120 1128" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="280" y="1120" fill="#0F766E" text-anchor="middle">追加: 8 KiB 超: close(1009)</text>
+  <path d="M440 1152 L480 1152 L480 1176 L440 1176" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="490" y="1160" fill="#1F2937">parseClientMessage()</text>
+  <text x="490" y="1182" fill="#1F2937">(messages.ts)</text>
+  <g data-box="変更後:参加する">
+    <rect x="20" y="1200" width="1120" height="28" fill="#F3F4F6"/>
+    <text x="32" y="1220" fill="#1F2937" font-weight="bold">参加する(join を受け取ったとき)</text>
+  </g>
+  <path d="M440 1268 L1030 1268" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="590" y="1260" fill="#0F766E" text-anchor="middle">変更: joinPlayer(上限150人)</text>
+  <path d="M1030 1288 L1070 1288 L1070 1324 L1030 1324" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="1020" y="1302" fill="#0F766E" text-anchor="end">変更: normalizeNickname()</text>
+  <text x="1020" y="1324" fill="#0F766E" text-anchor="end">制御文字・書式文字を除く</text>
+  <path d="M440 1360 L120 1360" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="1352" fill="#1F2937" text-anchor="middle">成功: joined、guest_view</text>
+  <path d="M440 1400 L120 1400" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="280" y="1392" fill="#0F766E" text-anchor="middle">変更: join_error(理由に full)</text>
+  <!-- 凡例 -->
+  <path d="M20 1452 L70 1452" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="80" y="1458" fill="#1F2937">変わらない</text>
+  <path d="M200 1452 L250 1452" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="260" y="1458" fill="#1F2937">追加</text>
+  <path d="M340 1452 L390 1452" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="400" y="1458" fill="#1F2937">変更</text>
+  <rect x="480" y="1440" width="50" height="24" fill="#CCFBF1" stroke="#1F2937"/>
+  <text x="540" y="1458" fill="#1F2937">新しいモジュール</text>
+  <rect x="720" y="1440" width="50" height="24" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="780" y="1458" fill="#1F2937">意図との食い違い</text>
+</svg>
