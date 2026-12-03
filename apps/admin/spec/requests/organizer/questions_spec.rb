@@ -215,6 +215,15 @@ RSpec.describe "Organizer questions", type: :request do
       assert_select "[role=status][data-sortable-target=status]", 1
     end
 
+    it "つまみと操作の説明は、JS が動くまで隠す" do
+      sign_in_as organizer
+
+      get organizer_questions_path
+
+      assert_select ".question__handle[hidden]", 2
+      assert_select ".hint[hidden][data-sortable-target=hint]", 1
+    end
+
     it "問題が 1 問だけなら、つまみを出さない" do
       sign_in_as organizer
       second_question.destroy!

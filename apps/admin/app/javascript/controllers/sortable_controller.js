@@ -9,12 +9,12 @@ const MESSAGES = {
 }
 
 export default class extends Controller {
-  static targets = ["list", "item", "handle", "status"]
+  static targets = ["list", "item", "handle", "hint", "status"]
   static values = { url: String }
 
   connect() {
     this.saving = false
-    this.handleTargets.forEach((handle) => { handle.hidden = false })
+    for (const element of [...this.handleTargets, ...this.hintTargets]) element.hidden = false
     this.sortable = Sortable.create(this.listTarget, {
       handle: ".question__handle",
       draggable: ".question",

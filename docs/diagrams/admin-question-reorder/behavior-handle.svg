@@ -56,8 +56,7 @@
   </g>
   <g data-box="変更後 画面:2 問以上・JS が動かない">
   <rect x="528" y="206" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
-  <text x="540" y="232" fill="#1F2937">番号と操作の説明が出る。</text>
-  <text x="540" y="256" fill="#1F2937">つまみは出ない</text>
+  <text x="540" y="256" fill="#1F2937">番号だけが出る</text>
   </g>
   <g data-box="変更後 画面:1 問だけ">
   <rect x="816" y="206" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
