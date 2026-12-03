@@ -92,12 +92,12 @@
   <text x="252" y="380" fill="#1F2937">↑ / ↓ キーで動かす</text>
   </g>
   <g data-box="変更後 画面:質問を新規作成する">
-  <rect x="528" y="306" width="276" height="88" fill="#F3F4F6"/>
-  <text x="540" y="356" fill="#1F2937">変更前と同じ</text>
+  <rect x="528" y="306" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="540" y="356" fill="#1F2937">番号付きで末尾に出る</text>
   </g>
   <g data-box="変更後 画面:質問を削除する">
-  <rect x="816" y="306" width="276" height="88" fill="#F3F4F6"/>
-  <text x="828" y="356" fill="#1F2937">変更前と同じ</text>
+  <rect x="816" y="306" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="828" y="356" fill="#1F2937">番号を詰めて表示する</text>
   </g>
   <g data-box="変更後 画面:開催回を作る">
   <rect x="1104" y="306" width="276" height="88" fill="#F3F4F6"/>

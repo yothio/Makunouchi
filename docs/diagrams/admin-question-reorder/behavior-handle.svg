@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 332" width="1120" height="332" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
-  <rect x="0" y="0" width="1120" height="332" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 356" width="1120" height="356" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1120" height="356" fill="#FFFFFF"/>
   <defs>
     <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
@@ -14,18 +14,18 @@
   <circle cx="32" cy="30" r="12" fill="#1F2937"/>
   <text x="32" y="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
   <text x="54" y="36" fill="#1F2937" font-size="20" font-weight="bold">条件ごとの挙動(軸: 質問の数と JS)</text>
-  <text x="54" y="62" fill="#1F2937">1 問だけならつまみを出さない。JS が動かなければ並び替えだけ使えない。この軸で変わるデータはないので、データの行は省く</text>
+  <text x="54" y="62" fill="#1F2937">編集と削除は、どの条件でも前後とも使える。この軸で変わるデータはないので、データの行は省く</text>
   <g data-box="列:2 問以上・JS が動く">
   <rect x="240" y="76" width="276" height="32" fill="#FFFFFF"/>
   <text x="378" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">2 問以上・JS が動く</text>
   </g>
-  <g data-box="列:1 問だけ">
+  <g data-box="列:2 問以上・JS が動かない">
   <rect x="528" y="76" width="276" height="32" fill="#FFFFFF"/>
-  <text x="666" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">1 問だけ</text>
+  <text x="666" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">2 問以上・JS が動かない</text>
   </g>
-  <g data-box="列:JS が動かない">
+  <g data-box="列:1 問だけ">
   <rect x="816" y="76" width="276" height="32" fill="#FFFFFF"/>
-  <text x="954" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">JS が動かない</text>
+  <text x="954" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">1 問だけ</text>
   </g>
   <g data-box="行:変更前 画面">
   <rect x="12" y="114" width="220" height="64" fill="#FFFFFF"/>
@@ -36,40 +36,42 @@
   <text x="252" y="140" fill="#1F2937" font-weight="bold">食い違い</text>
   <text x="252" y="164" fill="#1F2937">順番を変えられない</text>
   </g>
-  <g data-box="変更前 画面:1 問だけ">
+  <g data-box="変更前 画面:2 問以上・JS が動かない">
   <rect x="528" y="114" width="276" height="64" fill="#F3F4F6"/>
-  <text x="540" y="152" fill="#1F2937">一覧・編集・削除が使える</text>
+  <text x="540" y="152" fill="#1F2937">番号も説明もない一覧</text>
   </g>
-  <g data-box="変更前 画面:JS が動かない">
+  <g data-box="変更前 画面:1 問だけ">
   <rect x="816" y="114" width="276" height="64" fill="#F3F4F6"/>
-  <text x="828" y="152" fill="#1F2937">一覧・編集・削除が使える</text>
+  <text x="828" y="152" fill="#1F2937">番号も説明もない一覧</text>
   </g>
   <g data-box="行:変更後 画面">
-  <rect x="12" y="206" width="220" height="64" fill="#FFFFFF"/>
-  <text x="20" y="244" fill="#1F2937" font-weight="bold">変更後 画面</text>
+  <rect x="12" y="206" width="220" height="88" fill="#FFFFFF"/>
+  <text x="20" y="256" fill="#1F2937" font-weight="bold">変更後 画面</text>
   </g>
   <g data-box="変更後 画面:2 問以上・JS が動く">
-  <rect x="240" y="206" width="276" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3"/>
+  <rect x="240" y="206" width="276" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3"/>
   <text x="252" y="232" fill="#1F2937" font-weight="bold">意図通り</text>
-  <text x="252" y="256" fill="#1F2937">行の左端につまみ(⠿)が出る</text>
+  <text x="252" y="256" fill="#1F2937">番号、操作の説明、</text>
+  <text x="252" y="280" fill="#1F2937">つまみ(⠿)が出る</text>
+  </g>
+  <g data-box="変更後 画面:2 問以上・JS が動かない">
+  <rect x="528" y="206" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="540" y="232" fill="#1F2937">番号と操作の説明が出る。</text>
+  <text x="540" y="256" fill="#1F2937">つまみは出ない</text>
   </g>
   <g data-box="変更後 画面:1 問だけ">
-  <rect x="528" y="206" width="276" height="64" fill="#F3F4F6"/>
-  <text x="540" y="244" fill="#1F2937">変更前と同じ</text>
+  <rect x="816" y="206" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="828" y="256" fill="#1F2937">番号だけが出る</text>
   </g>
-  <g data-box="変更後 画面:JS が動かない">
-  <rect x="816" y="206" width="276" height="64" fill="#F3F4F6"/>
-  <text x="828" y="244" fill="#1F2937">変更前と同じ</text>
-  </g>
-  <rect x="20" y="294" width="40" height="20" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="1"/>
-  <text x="70" y="310" fill="#1F2937">意図通り</text>
-  <rect x="162" y="294" width="40" height="20" fill="#FEE2E2" stroke="#FEE2E2" stroke-width="1"/>
-  <text x="212" y="310" fill="#1F2937">食い違い</text>
-  <rect x="304" y="294" width="40" height="20" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1"/>
-  <text x="354" y="310" fill="#1F2937">それ以外・該当なし</text>
-  <rect x="526" y="294" width="40" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3"/>
-  <text x="576" y="310" fill="#1F2937">変更前から内容が変わったセル</text>
-  <circle cx="840" cy="304" r="12" fill="#1F2937"/>
-  <text x="840" y="310" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
-  <text x="860" y="310" fill="#1F2937">変更点の番号</text>
+  <rect x="20" y="318" width="40" height="20" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="1"/>
+  <text x="70" y="334" fill="#1F2937">意図通り</text>
+  <rect x="162" y="318" width="40" height="20" fill="#FEE2E2" stroke="#FEE2E2" stroke-width="1"/>
+  <text x="212" y="334" fill="#1F2937">食い違い</text>
+  <rect x="304" y="318" width="40" height="20" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1"/>
+  <text x="354" y="334" fill="#1F2937">それ以外・該当なし</text>
+  <rect x="526" y="318" width="40" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3"/>
+  <text x="576" y="334" fill="#1F2937">変更前から内容が変わったセル</text>
+  <circle cx="840" cy="328" r="12" fill="#1F2937"/>
+  <text x="840" y="334" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="860" y="334" fill="#1F2937">変更点の番号</text>
 </svg>
