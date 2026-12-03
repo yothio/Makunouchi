@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 468" width="1080" height="468" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1080" height="468" fill="#FFFFFF" />
+  <text x="52" y="36" fill="#1F2937" font-size="20" font-weight="bold">結果発表の前に参加するとき(軸: 参加人数)</text>
+  <g data-box="列:150人未満で新しく参加">
+    <rect x="240" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="370" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">150人未満で新しく参加</text>
+  </g>
+  <g data-box="列:150人以上で新しく参加">
+    <rect x="520" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="650" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">150人以上で新しく参加</text>
+  </g>
+  <g data-box="列:150人以上で再接続">
+    <rect x="800" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="930" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">150人以上で参加者が再接続</text>
+  </g>
+  <!-- 変更前 -->
+  <g data-box="行:変更前 画面(ゲスト)">
+    <rect x="12" y="92" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="130" fill="#1F2937" font-weight="bold">変更前 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):150人未満で新しく参加">
+    <rect x="240" y="92" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="118" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="142" fill="#1F2937">待機中か進行中の画面</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):150人以上で新しく参加">
+    <rect x="520" y="92" width="260" height="64" fill="#FEE2E2" />
+    <text x="532" y="118" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="532" y="142" fill="#1F2937">待機中か進行中の画面</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):150人以上で再接続">
+    <rect x="800" y="92" width="260" height="64" fill="#DCFCE7" />
+    <text x="812" y="118" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="812" y="142" fill="#1F2937">元の参加者として復帰</text>
+  </g>
+  <g data-box="行:変更前 データ(保存と応答)">
+    <rect x="12" y="168" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="194" fill="#1F2937" font-weight="bold">変更前 データ</text>
+    <text x="20" y="218" fill="#1F2937" font-weight="bold">(保存と応答)</text>
+  </g>
+  <g data-box="変更前 データ(保存と応答):150人未満で新しく参加">
+    <rect x="240" y="168" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="194" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="218" fill="#1F2937">参加者を1人追加、joined</text>
+  </g>
+  <g data-box="変更前 データ(保存と応答):150人以上で新しく参加">
+    <rect x="520" y="168" width="260" height="64" fill="#FEE2E2" />
+    <text x="532" y="194" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="532" y="218" fill="#1F2937">参加者を1人追加、joined</text>
+  </g>
+  <g data-box="変更前 データ(保存と応答):150人以上で再接続">
+    <rect x="800" y="168" width="260" height="64" fill="#DCFCE7" />
+    <text x="812" y="194" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="812" y="218" fill="#1F2937">人数は同じ、guest_view</text>
+  </g>
+  <!-- 変更後 -->
+  <g data-box="行:変更後 画面(ゲスト)">
+    <rect x="12" y="260" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="298" fill="#1F2937" font-weight="bold">変更後 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):150人未満で新しく参加">
+    <rect x="240" y="260" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="298" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):150人以上で新しく参加">
+    <rect x="520" y="260" width="260" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="532" y="286" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="532" y="310" fill="#1F2937">「参加人数がいっぱいです」</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):150人以上で再接続">
+    <rect x="800" y="260" width="260" height="64" fill="#DCFCE7" />
+    <text x="812" y="298" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="行:変更後 データ(保存と応答)">
+    <rect x="12" y="336" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="362" fill="#1F2937" font-weight="bold">変更後 データ</text>
+    <text x="20" y="386" fill="#1F2937" font-weight="bold">(保存と応答)</text>
+  </g>
+  <g data-box="変更後 データ(保存と応答):150人未満で新しく参加">
+    <rect x="240" y="336" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="374" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 データ(保存と応答):150人以上で新しく参加">
+    <rect x="520" y="336" width="260" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="532" y="362" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="532" y="386" fill="#1F2937">追加せず join_error: full</text>
+  </g>
+  <g data-box="変更後 データ(保存と応答):150人以上で再接続">
+    <rect x="800" y="336" width="260" height="64" fill="#DCFCE7" />
+    <text x="812" y="374" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <!-- 凡例 -->
+  <rect x="20" y="428" width="28" height="20" fill="#DCFCE7" />
+  <text x="58" y="444" fill="#1F2937">意図通り</text>
+  <rect x="160" y="428" width="28" height="20" fill="#FEE2E2" />
+  <text x="198" y="444" fill="#1F2937">食い違い</text>
+  <rect x="300" y="428" width="28" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3" />
+  <text x="338" y="444" fill="#1F2937">変更前から内容が変わったセル</text>
+  <circle cx="32" cy="30" r="12" fill="#1F2937" />
+  <text x="32" y="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="602" cy="438" r="12" fill="#1F2937" />
+  <text x="602" y="444" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="622" y="444" fill="#1F2937">変更点の番号</text>
+</svg>

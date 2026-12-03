@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 550" width="1140" height="550" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1140" height="550" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図(Worker) 変更前</text>
+  <g data-box="worker/index">
+    <rect x="20" y="60" width="440" height="128" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="32" y="86" fill="#1F2937" font-weight="bold">worker/index</text>
+    <text x="32" y="110" fill="#1F2937">要求を認証して SessionRoom に渡す</text>
+    <line x1="20" y1="124" x2="460" y2="124" stroke="#6B7280" />
+    <text x="32" y="148" fill="#1F2937">+ GET /ws/:sessionId/:role</text>
+    <text x="32" y="172" fill="#1F2937">他 7 件</text>
+  </g>
+  <g data-box="SessionRoom">
+    <rect x="640" y="60" width="480" height="200" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="652" y="86" fill="#1F2937" font-weight="bold">SessionRoom</text>
+    <text x="652" y="110" fill="#1F2937">extends DurableObject</text>
+    <text x="652" y="134" fill="#1F2937">開催回の状態と接続を持つ</text>
+    <line x1="640" y1="148" x2="1120" y2="148" stroke="#6B7280" />
+    <text x="652" y="172" fill="#1F2937">+ fetch(request: Request): Promise&lt;Response&gt;</text>
+    <text x="652" y="196" fill="#1F2937">+ init(quiz, host?): Promise&lt;"created" | "exists"&gt;</text>
+    <text x="652" y="220" fill="#1F2937">+ webSocketMessage(ws, raw): void</text>
+    <text x="652" y="244" fill="#1F2937">他 14 件</text>
+  </g>
+  <!-- 依存 -->
+  <path d="M460 120 L640 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="550" y="112" fill="#1F2937" text-anchor="middle">fetch を呼ぶ</text>
+</svg>

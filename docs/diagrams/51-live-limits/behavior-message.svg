@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 468" width="1080" height="468" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1080" height="468" fill="#FFFFFF" />
+  <text x="52" y="36" fill="#1F2937" font-size="20" font-weight="bold">メッセージを受け取るとき(軸: 大きさと種類)</text>
+  <g data-box="列:8 KiB 以下の文字列">
+    <rect x="240" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="370" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">8 KiB 以下の文字列</text>
+  </g>
+  <g data-box="列:8 KiB 超の文字列">
+    <rect x="520" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="650" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">8 KiB 超の文字列</text>
+  </g>
+  <g data-box="列:8 KiB 超のバイナリ">
+    <rect x="800" y="54" width="260" height="32" fill="#FFFFFF" />
+    <text x="930" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">8 KiB 超のバイナリ</text>
+  </g>
+  <!-- 変更前 -->
+  <g data-box="行:変更前 画面(送り手)">
+    <rect x="12" y="92" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="130" fill="#1F2937" font-weight="bold">変更前 画面(送り手)</text>
+  </g>
+  <g data-box="変更前 画面(送り手):8 KiB 以下の文字列">
+    <rect x="240" y="92" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="118" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="142" fill="#1F2937">操作の結果を表示</text>
+  </g>
+  <g data-box="変更前 画面(送り手):8 KiB 超の文字列">
+    <rect x="520" y="92" width="260" height="64" fill="#F3F4F6" />
+    <text x="532" y="118" fill="#1F2937">長すぎる名前なら</text>
+    <text x="532" y="142" fill="#1F2937">「1〜20 文字で入力…」</text>
+  </g>
+  <g data-box="変更前 画面(送り手):8 KiB 超のバイナリ">
+    <rect x="800" y="92" width="260" height="64" fill="#F3F4F6" />
+    <text x="812" y="118" fill="#1F2937">該当なし</text>
+    <text x="812" y="142" fill="#1F2937">(画面からは送らない)</text>
+  </g>
+  <g data-box="行:変更前 データ(処理と応答)">
+    <rect x="12" y="168" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="194" fill="#1F2937" font-weight="bold">変更前 データ</text>
+    <text x="20" y="218" fill="#1F2937" font-weight="bold">(処理と応答)</text>
+  </g>
+  <g data-box="変更前 データ(処理と応答):8 KiB 以下の文字列">
+    <rect x="240" y="168" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="194" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="252" y="218" fill="#1F2937">JSON を解析して処理</text>
+  </g>
+  <g data-box="変更前 データ(処理と応答):8 KiB 超の文字列">
+    <rect x="520" y="168" width="260" height="64" fill="#FEE2E2" />
+    <text x="532" y="194" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="532" y="218" fill="#1F2937">JSON を解析する</text>
+  </g>
+  <g data-box="変更前 データ(処理と応答):8 KiB 超のバイナリ">
+    <rect x="800" y="168" width="260" height="64" fill="#DCFCE7" />
+    <text x="812" y="194" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="812" y="218" fill="#1F2937">解析せず破棄、接続は維持</text>
+  </g>
+  <!-- 変更後 -->
+  <g data-box="行:変更後 画面(送り手)">
+    <rect x="12" y="260" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="298" fill="#1F2937" font-weight="bold">変更後 画面(送り手)</text>
+  </g>
+  <g data-box="変更後 画面(送り手):8 KiB 以下の文字列">
+    <rect x="240" y="260" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="298" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 画面(送り手):8 KiB 超の文字列">
+    <rect x="520" y="260" width="260" height="64" fill="#F3F4F6" stroke="#1F2937" stroke-width="3" />
+    <text x="532" y="286" fill="#1F2937">理由は出ず「再接続中…」</text>
+    <text x="532" y="310" fill="#1F2937">自動でつなぎ直す</text>
+  </g>
+  <g data-box="変更後 画面(送り手):8 KiB 超のバイナリ">
+    <rect x="800" y="260" width="260" height="64" fill="#F3F4F6" />
+    <text x="812" y="298" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="行:変更後 データ(処理と応答)">
+    <rect x="12" y="336" width="220" height="64" fill="#FFFFFF" />
+    <text x="20" y="362" fill="#1F2937" font-weight="bold">変更後 データ</text>
+    <text x="20" y="386" fill="#1F2937" font-weight="bold">(処理と応答)</text>
+  </g>
+  <g data-box="変更後 データ(処理と応答):8 KiB 以下の文字列">
+    <rect x="240" y="336" width="260" height="64" fill="#DCFCE7" />
+    <text x="252" y="374" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 データ(処理と応答):8 KiB 超の文字列">
+    <rect x="520" y="336" width="260" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="532" y="362" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="532" y="386" fill="#1F2937">解析せず破棄、1009 で切断</text>
+  </g>
+  <g data-box="変更後 データ(処理と応答):8 KiB 超のバイナリ">
+    <rect x="800" y="336" width="260" height="64" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="812" y="362" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="812" y="386" fill="#1F2937">解析せず破棄、1009 で切断</text>
+  </g>
+  <!-- 凡例 -->
+  <rect x="20" y="428" width="28" height="20" fill="#DCFCE7" />
+  <text x="58" y="444" fill="#1F2937">意図通り</text>
+  <rect x="160" y="428" width="28" height="20" fill="#FEE2E2" />
+  <text x="198" y="444" fill="#1F2937">食い違い</text>
+  <rect x="300" y="428" width="28" height="20" fill="#F3F4F6" />
+  <text x="338" y="444" fill="#1F2937">それ以外・該当なし</text>
+  <rect x="520" y="428" width="28" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3" />
+  <text x="558" y="444" fill="#1F2937">変更前から内容が変わったセル</text>
+  <circle cx="32" cy="30" r="12" fill="#1F2937" />
+  <text x="32" y="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="822" cy="438" r="12" fill="#1F2937" />
+  <text x="822" y="444" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="842" y="444" fill="#1F2937">変更点の番号</text>
+</svg>

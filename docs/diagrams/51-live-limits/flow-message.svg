@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 602" width="1400" height="602" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1400" height="602" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">メッセージを振り分けるまで(webSocketMessage)</text>
+  <text x="50" y="70" fill="#1F2937" font-size="20" font-weight="bold">変更前</text>
+  <g data-box="変更前:開始">
+    <rect x="50" y="86" width="330" height="40" fill="#F3F4F6" />
+    <text x="215" y="112" fill="#1F2937" text-anchor="middle" font-weight="bold">メッセージを受け取る</text>
+  </g>
+  <path d="M215 126 L215 154" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更前:開催回の状態がない?">
+    <rect x="50" y="154" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,154 362,154 380,178 362,202 68,202 50,178" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="184" fill="#6B7280" text-anchor="middle">開催回の状態がない?</text>
+  </g>
+  <path d="M380 178 L440 178" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="170" fill="#6B7280">はい</text>
+  <g data-box="変更前:開催回の状態がない?:出口">
+    <rect x="440" y="154" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="184" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M215 202 L215 322" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="310" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:文字列でない?">
+    <rect x="50" y="322" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,322 362,322 380,346 362,370 68,370 50,346" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="352" fill="#6B7280" text-anchor="middle">文字列でない?</text>
+  </g>
+  <path d="M380 346 L440 346" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="338" fill="#6B7280">はい</text>
+  <g data-box="変更前:文字列でない?:出口">
+    <rect x="440" y="322" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="352" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M215 370 L215 406" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="394" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:解析できない?">
+    <rect x="50" y="406" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="68,406 362,406 380,430 362,454 68,454 50,430" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="215" y="436" fill="#6B7280" text-anchor="middle">解析できない?</text>
+  </g>
+  <path d="M380 430 L440 430" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="390" y="422" fill="#6B7280">はい</text>
+  <g data-box="変更前:解析できない?:出口">
+    <rect x="440" y="406" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="452" y="436" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M215 454 L215 490" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="225" y="478" fill="#6B7280">いいえ</text>
+  <g data-box="変更前:終了">
+    <rect x="50" y="490" width="330" height="48" fill="#F3F4F6" />
+    <text x="215" y="520" fill="#1F2937" text-anchor="middle" font-weight="bold">種類と役割で振り分ける</text>
+  </g>
+  <text x="750" y="70" fill="#1F2937" font-size="20" font-weight="bold">変更後</text>
+  <g data-box="変更後:開始">
+    <rect x="750" y="86" width="330" height="40" fill="#F3F4F6" />
+    <text x="915" y="112" fill="#1F2937" text-anchor="middle" font-weight="bold">メッセージを受け取る</text>
+  </g>
+  <path d="M915 126 L915 154" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <g data-box="変更後:開催回の状態がない?">
+    <rect x="750" y="154" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,154 1062,154 1080,178 1062,202 768,202 750,178" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="184" fill="#6B7280" text-anchor="middle">開催回の状態がない?</text>
+  </g>
+  <path d="M1080 178 L1140 178" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="170" fill="#6B7280">はい</text>
+  <g data-box="変更後:開催回の状態がない?:出口">
+    <rect x="1140" y="154" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="184" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M915 202 L915 238" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="925" y="226" fill="#1F2937">いいえ</text>
+  <g data-box="変更後:8 KiB を超える?">
+    <rect x="750" y="238" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,238 1062,238 1080,262 1062,286 768,286 750,262" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" />
+    <text x="915" y="268" fill="#0F766E" text-anchor="middle">追加: 8 KiB を超える?</text>
+  </g>
+  <path d="M1080 262 L1140 262" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="1090" y="254" fill="#1F2937">はい</text>
+  <g data-box="変更後:8 KiB を超える?:出口">
+    <rect x="1140" y="238" width="250" height="48" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+    <text x="1152" y="268" fill="#0F766E">1009 で切断する</text>
+  </g>
+  <circle cx="728" cy="262" r="12" fill="#1F2937" />
+  <text x="728" y="268" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <path d="M915 286 L915 322" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="310" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:文字列でない?">
+    <rect x="750" y="322" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,322 1062,322 1080,346 1062,370 768,370 750,346" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="352" fill="#6B7280" text-anchor="middle">文字列でない?</text>
+  </g>
+  <path d="M1080 346 L1140 346" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="338" fill="#6B7280">はい</text>
+  <g data-box="変更後:文字列でない?:出口">
+    <rect x="1140" y="322" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="352" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M915 370 L915 406" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="394" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:解析できない?">
+    <rect x="750" y="406" width="330" height="48" fill="#FFFFFF" />
+    <polygon points="768,406 1062,406 1080,430 1062,454 768,454 750,430" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="915" y="436" fill="#6B7280" text-anchor="middle">解析できない?</text>
+  </g>
+  <path d="M1080 430 L1140 430" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1090" y="422" fill="#6B7280">はい</text>
+  <g data-box="変更後:解析できない?:出口">
+    <rect x="1140" y="406" width="250" height="48" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" />
+    <text x="1152" y="436" fill="#6B7280">何もしない</text>
+  </g>
+  <path d="M915 454 L915 490" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="925" y="478" fill="#6B7280">いいえ</text>
+  <g data-box="変更後:終了">
+    <rect x="750" y="490" width="330" height="48" fill="#F3F4F6" />
+    <text x="915" y="520" fill="#1F2937" text-anchor="middle" font-weight="bold">種類と役割で振り分ける</text>
+  </g>
+  <line x1="708" y1="54" x2="708" y2="538" stroke="#6B7280" stroke-dasharray="2 4" />
+  <path d="M50 572 L100 572" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="110" y="578" fill="#1F2937">変わらない</text>
+  <path d="M230 572 L280 572" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)" />
+  <text x="290" y="578" fill="#1F2937">追加</text>
+  <circle cx="374" cy="572" r="12" fill="#1F2937" />
+  <text x="374" y="578" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="394" y="578" fill="#1F2937">変更点の番号</text>
+</svg>

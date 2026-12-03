@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 964" width="1320" height="964" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1320" height="964" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">条件ごとの挙動(軸: 接続できない理由)</text>
+  <g data-box="列:通信が一時的に切れた">
+    <rect x="240" y="54" width="250" height="32" fill="#FFFFFF" />
+    <text x="365" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">通信が一時的に切れた</text>
+  </g>
+  <g data-box="列:開催回がない">
+    <rect x="510" y="54" width="250" height="32" fill="#FFFFFF" />
+    <text x="635" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">開催回がない</text>
+  </g>
+  <g data-box="列:開催回 ID の形式が不正">
+    <rect x="780" y="54" width="250" height="32" fill="#FFFFFF" />
+    <text x="905" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">開催回 ID の形式が不正</text>
+  </g>
+  <g data-box="列:トークンが不正">
+    <rect x="1050" y="54" width="250" height="32" fill="#FFFFFF" />
+    <text x="1175" y="76" fill="#1F2937" text-anchor="middle" font-weight="bold">トークンが不正</text>
+  </g>
+  <!-- 変更前 画面(ゲスト) -->
+  <g data-box="行:変更前 画面(ゲスト)">
+    <rect x="12" y="92" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="142" fill="#1F2937" font-weight="bold">変更前 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):通信が一時的に切れた">
+    <rect x="240" y="92" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="130" fill="#1F2937">「再接続中…」を出し</text>
+    <text x="252" y="154" fill="#1F2937">再接続する</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):開催回がない">
+    <rect x="510" y="92" width="250" height="88" fill="#FEE2E2" />
+    <text x="522" y="118" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="522" y="142" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="522" y="166" fill="#1F2937">再接続を繰り返す</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):開催回 ID の形式が不正">
+    <rect x="780" y="92" width="250" height="88" fill="#FEE2E2" />
+    <text x="792" y="118" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="792" y="142" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="792" y="166" fill="#1F2937">再接続を繰り返す</text>
+  </g>
+  <g data-box="変更前 画面(ゲスト):トークンが不正">
+    <rect x="1050" y="92" width="250" height="88" fill="#F3F4F6" />
+    <text x="1062" y="142" fill="#1F2937">該当なし</text>
+  </g>
+  <!-- 変更前 画面(投影) -->
+  <g data-box="行:変更前 画面(投影)">
+    <rect x="12" y="192" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="242" fill="#1F2937" font-weight="bold">変更前 画面(投影)</text>
+  </g>
+  <g data-box="変更前 画面(投影):通信が一時的に切れた">
+    <rect x="240" y="192" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="230" fill="#1F2937">「再接続中…」を出し</text>
+    <text x="252" y="254" fill="#1F2937">再接続する</text>
+  </g>
+  <g data-box="変更前 画面(投影):開催回がない">
+    <rect x="510" y="192" width="250" height="88" fill="#FEE2E2" />
+    <text x="522" y="218" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="522" y="242" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="522" y="266" fill="#1F2937">再接続を繰り返す</text>
+  </g>
+  <g data-box="変更前 画面(投影):開催回 ID の形式が不正">
+    <rect x="780" y="192" width="250" height="88" fill="#FEE2E2" />
+    <text x="792" y="218" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="792" y="242" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="792" y="266" fill="#1F2937">再接続を繰り返す</text>
+  </g>
+  <g data-box="変更前 画面(投影):トークンが不正">
+    <rect x="1050" y="192" width="250" height="88" fill="#FEE2E2" />
+    <text x="1062" y="218" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="1062" y="242" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="1062" y="266" fill="#1F2937">再接続を繰り返す</text>
+  </g>
+  <!-- 変更前 画面(幹事) -->
+  <g data-box="行:変更前 画面(幹事)">
+    <rect x="12" y="292" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="342" fill="#1F2937" font-weight="bold">変更前 画面(幹事)</text>
+  </g>
+  <g data-box="変更前 画面(幹事):通信が一時的に切れた">
+    <rect x="240" y="292" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="330" fill="#1F2937">「再接続中…」を出し</text>
+    <text x="252" y="354" fill="#1F2937">再接続する</text>
+  </g>
+  <g data-box="変更前 画面(幹事):開催回がない">
+    <rect x="510" y="292" width="250" height="88" fill="#FEE2E2" />
+    <text x="522" y="318" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="522" y="342" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="522" y="366" fill="#1F2937">再ログイン案内も出る</text>
+  </g>
+  <g data-box="変更前 画面(幹事):開催回 ID の形式が不正">
+    <rect x="780" y="292" width="250" height="88" fill="#FEE2E2" />
+    <text x="792" y="318" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="792" y="342" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="792" y="366" fill="#1F2937">再ログイン案内も出る</text>
+  </g>
+  <g data-box="変更前 画面(幹事):トークンが不正">
+    <rect x="1050" y="292" width="250" height="88" fill="#FEE2E2" />
+    <text x="1062" y="318" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="1062" y="342" fill="#1F2937">「再接続中…」のまま</text>
+    <text x="1062" y="366" fill="#1F2937">再ログイン案内も出る</text>
+  </g>
+  <!-- 変更前 データ(応答) -->
+  <g data-box="行:変更前 データ(応答)">
+    <rect x="12" y="392" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="442" fill="#1F2937" font-weight="bold">変更前 データ(応答)</text>
+  </g>
+  <g data-box="変更前 データ(応答):通信が一時的に切れた">
+    <rect x="240" y="392" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="442" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 データ(応答):開催回がない">
+    <rect x="510" y="392" width="250" height="88" fill="#FEE2E2" />
+    <text x="522" y="418" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="522" y="442" fill="#1F2937">HTTP 404</text>
+    <text x="522" y="466" fill="#1F2937">画面は理由を読めない</text>
+  </g>
+  <g data-box="変更前 データ(応答):開催回 ID の形式が不正">
+    <rect x="780" y="392" width="250" height="88" fill="#FEE2E2" />
+    <text x="792" y="418" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="792" y="442" fill="#1F2937">HTTP 404</text>
+    <text x="792" y="466" fill="#1F2937">画面は理由を読めない</text>
+  </g>
+  <g data-box="変更前 データ(応答):トークンが不正">
+    <rect x="1050" y="392" width="250" height="88" fill="#FEE2E2" />
+    <text x="1062" y="418" fill="#1F2937" font-weight="bold">食い違い</text>
+    <text x="1062" y="442" fill="#1F2937">HTTP 401</text>
+    <text x="1062" y="466" fill="#1F2937">画面は理由を読めない</text>
+  </g>
+  <!-- 変更後 画面(ゲスト) -->
+  <g data-box="行:変更後 画面(ゲスト)">
+    <rect x="12" y="508" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="558" fill="#1F2937" font-weight="bold">変更後 画面(ゲスト)</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):通信が一時的に切れた">
+    <rect x="240" y="508" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="558" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):開催回がない">
+    <rect x="510" y="508" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="522" y="534" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="522" y="558" fill="#1F2937">この QR コードは</text>
+    <text x="522" y="582" fill="#1F2937">使えません</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):開催回 ID の形式が不正">
+    <rect x="780" y="508" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="792" y="534" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="792" y="558" fill="#1F2937">この QR コードは</text>
+    <text x="792" y="582" fill="#1F2937">使えません</text>
+  </g>
+  <g data-box="変更後 画面(ゲスト):トークンが不正">
+    <rect x="1050" y="508" width="250" height="88" fill="#F3F4F6" />
+    <text x="1062" y="558" fill="#1F2937">該当なし</text>
+  </g>
+  <!-- 変更後 画面(投影) -->
+  <g data-box="行:変更後 画面(投影)">
+    <rect x="12" y="608" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="658" fill="#1F2937" font-weight="bold">変更後 画面(投影)</text>
+  </g>
+  <g data-box="変更後 画面(投影):通信が一時的に切れた">
+    <rect x="240" y="608" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="658" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 画面(投影):開催回がない">
+    <rect x="510" y="608" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="522" y="634" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="522" y="658" fill="#1F2937">この開催回は</text>
+    <text x="522" y="682" fill="#1F2937">見つかりません</text>
+  </g>
+  <g data-box="変更後 画面(投影):開催回 ID の形式が不正">
+    <rect x="780" y="608" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="792" y="634" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="792" y="658" fill="#1F2937">この開催回は</text>
+    <text x="792" y="682" fill="#1F2937">見つかりません</text>
+  </g>
+  <g data-box="変更後 画面(投影):トークンが不正">
+    <rect x="1050" y="608" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="1062" y="634" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="1062" y="658" fill="#1F2937">URL が正しくありません</text>
+    <text x="1062" y="682" fill="#1F2937">(トークン不一致)</text>
+  </g>
+  <!-- 変更後 画面(幹事) -->
+  <g data-box="行:変更後 画面(幹事)">
+    <rect x="12" y="708" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="758" fill="#1F2937" font-weight="bold">変更後 画面(幹事)</text>
+  </g>
+  <g data-box="変更後 画面(幹事):通信が一時的に切れた">
+    <rect x="240" y="708" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="758" fill="#1F2937">変更前と同じ</text>
+  </g>
+  <g data-box="変更後 画面(幹事):開催回がない">
+    <rect x="510" y="708" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="522" y="734" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="522" y="758" fill="#1F2937">この開催回は</text>
+    <text x="522" y="782" fill="#1F2937">見つかりません</text>
+  </g>
+  <g data-box="変更後 画面(幹事):開催回 ID の形式が不正">
+    <rect x="780" y="708" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="792" y="734" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="792" y="758" fill="#1F2937">この開催回は</text>
+    <text x="792" y="782" fill="#1F2937">見つかりません</text>
+  </g>
+  <g data-box="変更後 画面(幹事):トークンが不正">
+    <rect x="1050" y="708" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="1062" y="746" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="1062" y="770" fill="#1F2937">URL が正しくありません</text>
+  </g>
+  <!-- 変更後 データ(応答) -->
+  <g data-box="行:変更後 データ(応答)">
+    <rect x="12" y="808" width="220" height="88" fill="#FFFFFF" />
+    <text x="20" y="858" fill="#1F2937" font-weight="bold">変更後 データ(応答)</text>
+  </g>
+  <g data-box="変更後 データ(応答):通信が一時的に切れた">
+    <rect x="240" y="808" width="250" height="88" fill="#F3F4F6" />
+    <text x="252" y="858" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更後 データ(応答):開催回がない">
+    <rect x="510" y="808" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="522" y="834" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="522" y="858" fill="#1F2937">101 のあと</text>
+    <text x="522" y="882" fill="#1F2937">4404 で閉じる</text>
+  </g>
+  <g data-box="変更後 データ(応答):開催回 ID の形式が不正">
+    <rect x="780" y="808" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="792" y="834" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="792" y="858" fill="#1F2937">101 のあと</text>
+    <text x="792" y="882" fill="#1F2937">4404 で閉じる</text>
+  </g>
+  <g data-box="変更後 データ(応答):トークンが不正">
+    <rect x="1050" y="808" width="250" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3" />
+    <text x="1062" y="834" fill="#1F2937" font-weight="bold">意図通り</text>
+    <text x="1062" y="858" fill="#1F2937">101 のあと</text>
+    <text x="1062" y="882" fill="#1F2937">4401 で閉じる</text>
+  </g>
+  <!-- 凡例 -->
+  <rect x="20" y="920" width="28" height="20" fill="#DCFCE7" />
+  <text x="58" y="936" fill="#1F2937">意図通り</text>
+  <rect x="160" y="920" width="28" height="20" fill="#FEE2E2" />
+  <text x="198" y="936" fill="#1F2937">食い違い</text>
+  <rect x="300" y="920" width="28" height="20" fill="#F3F4F6" />
+  <text x="338" y="936" fill="#1F2937">それ以外・該当なし</text>
+  <rect x="520" y="920" width="28" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3" />
+  <text x="558" y="936" fill="#1F2937">変更前から内容が変わったセル</text>
+  <circle cx="214" cy="136" r="12" fill="#1F2937" />
+  <text x="214" y="142" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="214" cy="236" r="12" fill="#1F2937" />
+  <text x="214" y="242" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="214" cy="336" r="12" fill="#1F2937" />
+  <text x="214" y="342" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="740" cy="412" r="12" fill="#1F2937" />
+  <text x="740" y="418" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1010" cy="412" r="12" fill="#1F2937" />
+  <text x="1010" y="418" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1280" cy="412" r="12" fill="#1F2937" />
+  <text x="1280" y="418" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="214" cy="552" r="12" fill="#1F2937" />
+  <text x="214" y="558" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="214" cy="652" r="12" fill="#1F2937" />
+  <text x="214" y="658" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="214" cy="752" r="12" fill="#1F2937" />
+  <text x="214" y="758" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="740" cy="828" r="12" fill="#1F2937" />
+  <text x="740" y="834" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1010" cy="828" r="12" fill="#1F2937" />
+  <text x="1010" y="834" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1280" cy="828" r="12" fill="#1F2937" />
+  <text x="1280" y="834" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="822" cy="930" r="12" fill="#1F2937" />
+  <text x="822" y="936" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="842" y="936" fill="#1F2937">変更点の番号</text>
+</svg>

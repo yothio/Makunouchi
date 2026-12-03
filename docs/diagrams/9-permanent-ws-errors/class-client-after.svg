@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 730" width="1380" height="730" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1380" height="730" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C" />
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図(クライアント) 変更後</text>
+  <g data-box="GuestApp / ScreenApp / HostApp">
+    <rect x="20" y="60" width="360" height="152" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="32" y="86" fill="#1F2937" font-weight="bold">GuestApp / ScreenApp / HostApp</text>
+    <text x="32" y="110" fill="#1F2937">接続の状態に応じた画面を出す</text>
+    <line x1="20" y1="124" x2="380" y2="124" stroke="#6B7280" />
+    <text x="32" y="148" fill="#0F766E">+ GuestApp(props): JSX〔変更〕</text>
+    <text x="32" y="172" fill="#0F766E">+ ScreenApp(props): JSX〔変更〕</text>
+    <text x="32" y="196" fill="#0F766E">+ HostApp(props): JSX〔変更〕</text>
+  </g>
+  <g data-box="useGuest / Screen / HostSession">
+    <rect x="480" y="60" width="400" height="176" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="492" y="86" fill="#1F2937" font-weight="bold">useGuest / Screen / HostSession</text>
+    <text x="492" y="110" fill="#1F2937">役割ごとの接続と表示の状態を持つ</text>
+    <line x1="480" y1="124" x2="880" y2="124" stroke="#6B7280" />
+    <text x="492" y="148" fill="#0F766E">+ useGuestSession(sessionId)〔変更〕</text>
+    <text x="492" y="172" fill="#0F766E">+ useScreenSession(sessionId, token)〔変更〕</text>
+    <text x="492" y="196" fill="#0F766E">+ useHostSession(sessionId, token)〔変更〕</text>
+    <text x="492" y="220" fill="#0F766E">- permanentError〔追加〕</text>
+  </g>
+  <g data-box="use-live-socket">
+    <rect x="980" y="60" width="380" height="152" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="992" y="86" fill="#1F2937" font-weight="bold">use-live-socket</text>
+    <text x="992" y="110" fill="#1F2937">接続を React の状態につなぐ</text>
+    <line x1="980" y1="124" x2="1360" y2="124" stroke="#6B7280" />
+    <text x="992" y="148" fill="#0F766E">+ useLiveSocket(url, options)〔変更〕</text>
+    <text x="992" y="172" fill="#0F766E">+ options.onPermanentClose?〔追加〕</text>
+    <text x="992" y="196" fill="#1F2937">他 1 件</text>
+  </g>
+  <g data-box="reconnecting-socket">
+    <rect x="980" y="320" width="380" height="152" fill="#FFFFFF" stroke="#1F2937" />
+    <text x="992" y="346" fill="#1F2937" font-weight="bold">reconnecting-socket</text>
+    <text x="992" y="370" fill="#1F2937">切れた接続をつなぎ直す</text>
+    <line x1="980" y1="384" x2="1360" y2="384" stroke="#6B7280" />
+    <text x="992" y="408" fill="#0F766E">+ createReconnectingSocket(opts)〔変更〕</text>
+    <text x="992" y="432" fill="#0F766E">+ opts.onPermanentClose?〔追加〕</text>
+    <text x="992" y="456" fill="#1F2937">他 1 件</text>
+  </g>
+  <!-- 依存 -->
+  <path d="M380 120 L480 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="430" y="112" fill="#1F2937" text-anchor="middle">使う</text>
+  <path d="M880 120 L980 120" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="930" y="112" fill="#1F2937" text-anchor="middle">使う</text>
+  <path d="M1170 212 L1170 320" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="1180" y="270" fill="#1F2937">使う</text>
+  <g data-box="permanent-ws-error">
+    <rect x="480" y="320" width="440" height="128" fill="#CCFBF1" stroke="#1F2937" />
+    <text x="492" y="346" fill="#1F2937" font-weight="bold">permanent-ws-error</text>
+    <text x="492" y="370" fill="#1F2937">終了コードを理由の文言に変える</text>
+    <line x1="480" y1="384" x2="920" y2="384" stroke="#6B7280" />
+    <text x="492" y="408" fill="#0F766E">+ PermanentWsError〔追加〕</text>
+    <text x="492" y="432" fill="#0F766E">+ 関数4件: コード変換、guest・screen・host 文言</text>
+  </g>
+  <g data-box="ws-close">
+    <rect x="980" y="540" width="380" height="128" fill="#CCFBF1" stroke="#1F2937" />
+    <text x="992" y="566" fill="#1F2937" font-weight="bold">ws-close</text>
+    <text x="992" y="590" fill="#1F2937">恒久エラーの終了コードを決める</text>
+    <line x1="980" y1="604" x2="1360" y2="604" stroke="#6B7280" />
+    <text x="992" y="628" fill="#0F766E">+ 終了コード 4404 / 4401〔追加〕</text>
+    <text x="992" y="652" fill="#0F766E">+ isPermanentWsClose(code)〔追加〕</text>
+  </g>
+  <path d="M680 236 L680 320" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="690" y="284" fill="#0F766E">コードを変換(追加)</text>
+  <path d="M200 212 L200 380 L480 380" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="340" y="372" fill="#0F766E" text-anchor="middle">文言を取得(追加)</text>
+  <path d="M1170 472 L1170 540" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="1180" y="512" fill="#0F766E">判定(追加)</text>
+  <path d="M700 448 L700 600 L980 600" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="840" y="592" fill="#0F766E" text-anchor="middle">コードを参照(追加)</text>
+  <!-- 凡例 -->
+  <path d="M20 700 L70 700" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="80" y="706" fill="#1F2937">変わらない</text>
+  <path d="M190 700 L240 700" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)" />
+  <text x="250" y="706" fill="#1F2937">追加・変更</text>
+  <rect x="370" y="690" width="28" height="20" fill="#CCFBF1" stroke="#1F2937" />
+  <text x="408" y="706" fill="#1F2937">新しいモジュール</text>
+  <circle cx="362" cy="80" r="12" fill="#1F2937" />
+  <text x="362" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="862" cy="80" r="12" fill="#1F2937" />
+  <text x="862" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1342" cy="80" r="12" fill="#1F2937" />
+  <text x="1342" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1342" cy="340" r="12" fill="#1F2937" />
+  <text x="1342" y="346" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="902" cy="340" r="12" fill="#1F2937" />
+  <text x="902" y="346" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1286" cy="560" r="12" fill="#1F2937" />
+  <text x="1286" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="1314" cy="560" r="12" fill="#1F2937" />
+  <text x="1314" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="1342" cy="560" r="12" fill="#1F2937" />
+  <text x="1342" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="576" cy="700" r="12" fill="#1F2937" />
+  <text x="576" y="706" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="596" y="706" fill="#1F2937">変更点の番号</text>
+</svg>
