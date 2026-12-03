@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 850" width="1380" height="850" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1380" height="850" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <text x="40" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図 変更前</text>
+  <g data-box="index.html.erb">
+  <rect x="40" y="60" width="380" height="104" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="52" y="86" fill="#1F2937" font-weight="bold">index.html.erb</text>
+  <text x="52" y="110" fill="#1F2937">質問解答の一覧の画面</text>
+  <line x1="40" y1="124" x2="420" y2="124" stroke="#6B7280"/>
+  <text x="52" y="148" fill="#1F2937">タイトル・正解・削除ボタン</text>
+  </g>
+  <g data-box="QuestionsController">
+  <rect x="500" y="60" width="380" height="72" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="512" y="86" fill="#1F2937" font-weight="bold">QuestionsController</text>
+  <text x="512" y="110" fill="#1F2937">一覧・追加・編集・削除の入口</text>
+  </g>
+  <g data-box="User">
+  <rect x="960" y="60" width="380" height="128" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="972" y="86" fill="#1F2937" font-weight="bold">User</text>
+  <text x="972" y="110" fill="#1F2937">主催者。質問の並びを決める</text>
+  <line x1="960" y1="124" x2="1340" y2="124" stroke="#6B7280"/>
+  <text x="972" y="148" fill="#1F2937">+ questions(id 順)</text>
+  <text x="972" y="172" fill="#1F2937">他 3 件</text>
+  </g>
+  <g data-box="Question">
+  <rect x="500" y="200" width="380" height="128" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="512" y="226" fill="#1F2937" font-weight="bold">Question</text>
+  <text x="512" y="250" fill="#1F2937">質問</text>
+  <line x1="500" y1="264" x2="880" y2="264" stroke="#6B7280"/>
+  <text x="512" y="288" fill="#1F2937">+ choices(): Array</text>
+  <text x="512" y="312" fill="#1F2937">他 7 件</text>
+  </g>
+  <g data-box="QuizSession">
+  <rect x="960" y="360" width="280" height="72" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="972" y="386" fill="#1F2937" font-weight="bold">QuizSession</text>
+  <text x="972" y="410" fill="#1F2937">開催回に質問を写し取る</text>
+  </g>
+  <path d="M500 96 L420 96" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="460" y="88" fill="#1F2937" text-anchor="middle">描画</text>
+  <path d="M880 96 L960 96" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="920" y="88" fill="#1F2937" text-anchor="middle">読む</text>
+  <path d="M690 132 L690 200" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="700" y="172" fill="#1F2937">save / destroy!</text>
+  <path d="M1000 188 L1000 250 L880 250" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="990" y="240" fill="#1F2937" text-anchor="end">has_many</text>
+  <path d="M1200 360 L1200 188" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="1190" y="330" fill="#1F2937" text-anchor="end">user.questions</text>
+</svg>

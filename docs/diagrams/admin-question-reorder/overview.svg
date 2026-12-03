@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 780" width="1320" height="780" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1320" height="780" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">全体図</text>
+  <text x="20" y="68" fill="#1F2937">意図: 主催者は、質問を作成したあとでも、質問の順番を入れ替えられるべき</text>
+  <g data-box="index.html.erb">
+  <rect x="20" y="104" width="260" height="64" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="32" y="132" fill="#1F2937" font-weight="bold">index.html.erb</text>
+  <text x="32" y="156" fill="#1F2937">質問解答の一覧の画面</text>
+  </g>
+  <circle cx="262" cy="104" r="12" fill="#1F2937"/>
+  <text x="262" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="234" cy="104" r="12" fill="#1F2937"/>
+  <text x="234" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="sortable_controller.js">
+  <rect x="360" y="104" width="260" height="64" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+  <text x="372" y="132" fill="#1F2937" font-weight="bold">sortable_controller.js</text>
+  <text x="372" y="156" fill="#1F2937">並び替えと保存(SortableJS)</text>
+  </g>
+  <circle cx="602" cy="104" r="12" fill="#1F2937"/>
+  <text x="602" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="574" cy="104" r="12" fill="#1F2937"/>
+  <text x="574" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="QuestionOrdersController">
+  <rect x="700" y="104" width="260" height="64" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+  <text x="712" y="132" fill="#1F2937" font-weight="bold">QuestionOrdersController</text>
+  <text x="712" y="156" fill="#1F2937">並び順を受け付ける</text>
+  </g>
+  <circle cx="942" cy="104" r="12" fill="#1F2937"/>
+  <text x="942" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <g data-box="User">
+  <rect x="1040" y="104" width="260" height="64" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="1052" y="132" fill="#1F2937" font-weight="bold">User</text>
+  <text x="1052" y="156" fill="#1F2937">並びを決め、並び替える</text>
+  </g>
+  <circle cx="1282" cy="104" r="12" fill="#1F2937"/>
+  <text x="1282" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <circle cx="1254" cy="104" r="12" fill="#1F2937"/>
+  <text x="1254" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1226" cy="104" r="12" fill="#1F2937"/>
+  <text x="1226" y="110" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="QuestionsController">
+  <rect x="20" y="224" width="260" height="64" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+  <text x="32" y="252" fill="#1F2937" font-weight="bold">QuestionsController</text>
+  <text x="32" y="276" fill="#1F2937">一覧・追加・削除の入口</text>
+  </g>
+  <g data-box="QuizSession">
+  <rect x="700" y="224" width="260" height="64" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+  <text x="712" y="252" fill="#1F2937" font-weight="bold">QuizSession</text>
+  <text x="712" y="276" fill="#1F2937">開催回に質問を写し取る</text>
+  </g>
+  <g data-box="Question">
+  <rect x="1040" y="224" width="260" height="64" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="1052" y="252" fill="#1F2937" font-weight="bold">Question</text>
+  <text x="1052" y="276" fill="#1F2937">順番(position)を持つ</text>
+  </g>
+  <circle cx="1282" cy="224" r="12" fill="#1F2937"/>
+  <text x="1282" y="230" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <circle cx="1254" cy="224" r="12" fill="#1F2937"/>
+  <text x="1254" y="230" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <circle cx="1226" cy="224" r="12" fill="#1F2937"/>
+  <text x="1226" y="230" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1198" cy="224" r="12" fill="#1F2937"/>
+  <text x="1198" y="230" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M280 136 L360 136" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <path d="M620 136 L700 136" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="660" y="128" fill="#0F766E" text-anchor="middle">PATCH</text>
+  <path d="M960 136 L1040 136" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <path d="M150 224 L150 168" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M280 256 L320 256 L320 196 L1080 196 L1080 168" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M960 256 L1000 256 L1000 210 L1120 210 L1120 168" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <path d="M1160 168 L1160 224" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M150 288 L150 312 L1170 312 L1170 288" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="64" y="350" fill="#1F2937" font-weight="bold">変更点</text>
+  <text x="300" y="350" fill="#1F2937" font-weight="bold">変更前</text>
+  <text x="760" y="350" fill="#1F2937" font-weight="bold">変更後</text>
+  <circle cx="36" cy="390" r="12" fill="#1F2937"/>
+  <text x="36" y="396" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text x="64" y="396" fill="#1F2937">一覧での並び替え</text>
+  <g data-box="変更前1">
+  <rect x="300" y="362" width="430" height="56" fill="#FEE2E2"/>
+  <text x="312" y="386" fill="#1F2937">食い違い: 作成順で固定。</text>
+  <text x="312" y="408" fill="#1F2937">変えるには削除して作り直す</text>
+  </g>
+  <g data-box="変更後1">
+  <rect x="760" y="362" width="540" height="56" fill="#DCFCE7"/>
+  <text x="772" y="386" fill="#1F2937">意図通り: つまみのドラッグか ↑ / ↓ キーで動かす。</text>
+  <text x="772" y="408" fill="#1F2937">行頭の番号と操作の説明も出す</text>
+  </g>
+  <path d="M730 390 L760 390" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <circle cx="36" cy="458" r="12" fill="#1F2937"/>
+  <text x="36" y="464" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text x="64" y="464" fill="#1F2937">保存と結果の表示</text>
+  <g data-box="変更前2">
+  <rect x="300" y="430" width="430" height="56" fill="#F3F4F6"/>
+  <text x="312" y="464" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更後2">
+  <rect x="760" y="430" width="540" height="56" fill="#F3F4F6"/>
+  <text x="772" y="454" fill="#1F2937">離した時点で自動保存し、結果を表示する。</text>
+  <text x="772" y="476" fill="#1F2937">失敗したら元の順番に戻し、読み込み直しを促す</text>
+  </g>
+  <path d="M730 458 L760 458" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <circle cx="36" cy="526" r="12" fill="#1F2937"/>
+  <text x="36" y="532" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text x="64" y="532" fill="#1F2937">並び順の受け付け</text>
+  <g data-box="変更前3">
+  <rect x="300" y="498" width="430" height="56" fill="#F3F4F6"/>
+  <text x="312" y="532" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更後3">
+  <rect x="760" y="498" width="540" height="56" fill="#F3F4F6"/>
+  <text x="772" y="522" fill="#1F2937">PATCH で元の順番(from)と新しい順番(to)を受ける。</text>
+  <text x="772" y="544" fill="#1F2937">from が今の順番と違えば、保存せずに 409</text>
+  </g>
+  <path d="M730 526 L760 526" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <circle cx="36" cy="594" r="12" fill="#1F2937"/>
+  <text x="36" y="600" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text x="64" y="600" fill="#1F2937">質問の追加・削除</text>
+  <g data-box="変更前4">
+  <rect x="300" y="566" width="430" height="56" fill="#F3F4F6"/>
+  <text x="312" y="600" fill="#1F2937">行を追加・削除するだけ</text>
+  </g>
+  <g data-box="変更後4">
+  <rect x="760" y="566" width="540" height="56" fill="#F3F4F6"/>
+  <text x="772" y="590" fill="#1F2937">追加は末尾の番号を振り、削除は後ろを詰める。</text>
+  <text x="772" y="612" fill="#1F2937">user の行をロックする</text>
+  </g>
+  <path d="M730 594 L760 594" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <circle cx="36" cy="662" r="12" fill="#1F2937"/>
+  <text x="36" y="668" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <text x="64" y="668" fill="#1F2937">開催回の出題順</text>
+  <g data-box="変更前5">
+  <rect x="300" y="634" width="430" height="56" fill="#FEE2E2"/>
+  <text x="312" y="668" fill="#1F2937">食い違い: 作成順で出題する</text>
+  </g>
+  <g data-box="変更後5">
+  <rect x="760" y="634" width="540" height="56" fill="#DCFCE7"/>
+  <text x="772" y="658" fill="#1F2937">意図通り: 一覧の順番で出題する。</text>
+  <text x="772" y="680" fill="#1F2937">作成済みの開催回は変わらない</text>
+  </g>
+  <path d="M730 662 L760 662" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <rect x="20" y="720" width="40" height="20" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+  <text x="70" y="736" fill="#1F2937">新しいファイル</text>
+  <rect x="210" y="720" width="40" height="20" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="260" y="736" fill="#1F2937">変更するファイル</text>
+  <rect x="416" y="720" width="40" height="20" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+  <text x="466" y="736" fill="#1F2937">変更しない</text>
+  <rect x="574" y="720" width="40" height="20" fill="#FEE2E2" stroke="#FEE2E2" stroke-width="1"/>
+  <text x="624" y="736" fill="#1F2937">食い違い</text>
+  <rect x="716" y="720" width="40" height="20" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="1"/>
+  <text x="766" y="736" fill="#1F2937">意図通り</text>
+  <rect x="858" y="720" width="40" height="20" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1"/>
+  <text x="908" y="736" fill="#1F2937">それ以外・該当なし</text>
+  <circle cx="1092" cy="730" r="12" fill="#1F2937"/>
+  <text x="1092" y="736" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="1112" y="736" fill="#1F2937">変更点の番号</text>
+  <path d="M20 760 L70 760" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="80" y="766" fill="#1F2937">変わらない呼び出し</text>
+  <path d="M260 760 L310 760" fill="none" stroke="#0F766E" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="320" y="766" fill="#1F2937">追加</text>
+  <path d="M390 760 L440 760" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="450" y="766" fill="#1F2937">変更</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 850" width="1380" height="850" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1380" height="850" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <text x="40" y="36" fill="#1F2937" font-size="20" font-weight="bold">クラス図 変更後</text>
+  <g data-box="index.html.erb">
+  <rect x="40" y="60" width="380" height="176" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="52" y="86" fill="#1F2937" font-weight="bold">index.html.erb</text>
+  <text x="52" y="110" fill="#1F2937">質問解答の一覧の画面</text>
+  <line x1="40" y1="124" x2="420" y2="124" stroke="#6B7280"/>
+  <text x="52" y="148" fill="#1F2937">タイトル・正解・削除ボタン</text>
+  <text x="52" y="172" fill="#0F766E">番号(CSS)・操作の説明〔追加〕</text>
+  <text x="52" y="196" fill="#0F766E">つまみ(⠿ の button)〔追加〕</text>
+  <text x="52" y="220" fill="#0F766E">結果の表示(role="status")〔追加〕</text>
+  </g>
+  <circle cx="400" cy="80" r="12" fill="#1F2937"/>
+  <text x="400" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="372" cy="80" r="12" fill="#1F2937"/>
+  <text x="372" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="QuestionsController">
+  <rect x="500" y="60" width="380" height="72" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="512" y="86" fill="#1F2937" font-weight="bold">QuestionsController</text>
+  <text x="512" y="110" fill="#1F2937">一覧・追加・編集・削除の入口</text>
+  </g>
+  <g data-box="User">
+  <rect x="960" y="60" width="380" height="152" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="972" y="86" fill="#1F2937" font-weight="bold">User</text>
+  <text x="972" y="110" fill="#1F2937">主催者。質問の並びを決める</text>
+  <line x1="960" y1="124" x2="1340" y2="124" stroke="#6B7280"/>
+  <text x="972" y="148" fill="#0F766E">+ questions(position, id 順)〔変更〕</text>
+  <text x="972" y="172" fill="#0F766E">+ reorder_questions(from, to)〔追加〕</text>
+  <text x="972" y="196" fill="#1F2937">他 3 件</text>
+  </g>
+  <circle cx="1320" cy="80" r="12" fill="#1F2937"/>
+  <text x="1320" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <circle cx="1292" cy="80" r="12" fill="#1F2937"/>
+  <text x="1292" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="1264" cy="80" r="12" fill="#1F2937"/>
+  <text x="1264" y="86" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="Question">
+  <rect x="500" y="200" width="380" height="272" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="512" y="226" fill="#1F2937" font-weight="bold">Question</text>
+  <text x="512" y="250" fill="#1F2937">質問。順番も持つ</text>
+  <line x1="500" y1="264" x2="880" y2="264" stroke="#6B7280"/>
+  <text x="512" y="288" fill="#1F2937">+ choices(): Array</text>
+  <text x="512" y="312" fill="#0F766E">+ position: Integer〔追加〕</text>
+  <text x="512" y="336" fill="#0F766E">+ renumber(ids): 番号を振る〔追加〕</text>
+  <text x="512" y="360" fill="#0F766E">- list(): 並び順の質問〔追加〕</text>
+  <text x="512" y="384" fill="#0F766E">- append_to_list(): 末尾に入れる〔追加〕</text>
+  <text x="512" y="408" fill="#0F766E">- close_gap(): 後ろを詰める〔追加〕</text>
+  <text x="512" y="432" fill="#0F766E">- lock_list(): user の行をロック〔追加〕</text>
+  <text x="512" y="456" fill="#1F2937">他 7 件</text>
+  </g>
+  <circle cx="860" cy="220" r="12" fill="#1F2937"/>
+  <text x="860" y="226" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <circle cx="832" cy="220" r="12" fill="#1F2937"/>
+  <text x="832" y="226" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <circle cx="804" cy="220" r="12" fill="#1F2937"/>
+  <text x="804" y="226" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="776" cy="220" r="12" fill="#1F2937"/>
+  <text x="776" y="226" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="QuizSession">
+  <rect x="960" y="360" width="280" height="72" fill="#FFFFFF" stroke="#1F2937" stroke-width="1"/>
+  <text x="972" y="386" fill="#1F2937" font-weight="bold">QuizSession</text>
+  <text x="972" y="410" fill="#1F2937">開催回に質問を写し取る</text>
+  </g>
+  <g data-box="sortable_controller.js">
+  <rect x="40" y="540" width="380" height="248" fill="#CCFBF1" stroke="#1F2937" stroke-width="1"/>
+  <text x="52" y="566" fill="#1F2937" font-weight="bold">sortable_controller.js</text>
+  <text x="52" y="590" fill="#1F2937">ドラッグとキー操作、保存(SortableJS)</text>
+  <line x1="40" y1="604" x2="420" y2="604" stroke="#6B7280"/>
+  <text x="52" y="628" fill="#0F766E">+ connect(): つまみを表示する〔追加〕</text>
+  <text x="52" y="652" fill="#0F766E">+ moveUp() / moveDown()〔追加〕</text>
+  <text x="52" y="676" fill="#0F766E">+ save(): 自動保存〔追加〕</text>
+  <text x="52" y="700" fill="#0F766E">+ patchOrder(): 10 秒で打ち切る〔追加〕</text>
+  <text x="52" y="724" fill="#0F766E">+ restore(): 元の順番に戻す〔追加〕</text>
+  <text x="52" y="748" fill="#0F766E">+ 補助 4 件: disconnect, moveBy,</text>
+  <text x="52" y="772" fill="#0F766E">  idsOf, setSaving〔追加〕</text>
+  </g>
+  <circle cx="400" cy="560" r="12" fill="#1F2937"/>
+  <text x="400" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <circle cx="372" cy="560" r="12" fill="#1F2937"/>
+  <text x="372" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <g data-box="QuestionOrdersController">
+  <rect x="500" y="540" width="380" height="128" fill="#CCFBF1" stroke="#1F2937" stroke-width="1"/>
+  <text x="512" y="566" fill="#1F2937" font-weight="bold">QuestionOrdersController</text>
+  <text x="512" y="590" fill="#1F2937">並び順を受け付ける</text>
+  <line x1="500" y1="604" x2="880" y2="604" stroke="#6B7280"/>
+  <text x="512" y="628" fill="#0F766E">+ update(): 204/400/409/422〔追加〕</text>
+  <text x="512" y="652" fill="#0F766E">- permutation?(from, to)〔追加〕</text>
+  </g>
+  <circle cx="860" cy="560" r="12" fill="#1F2937"/>
+  <text x="860" y="566" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M500 96 L420 96" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="460" y="88" fill="#1F2937" text-anchor="middle">描画</text>
+  <path d="M880 96 L960 96" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="920" y="88" fill="#1F2937" text-anchor="middle">読む</text>
+  <path d="M690 132 L690 200" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="700" y="172" fill="#1F2937">save / destroy!</text>
+  <path d="M1000 212 L1000 250 L880 250" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="990" y="240" fill="#1F2937" text-anchor="end">has_many</text>
+  <path d="M1200 360 L1200 212" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="1190" y="330" fill="#1F2937" text-anchor="end">user.questions</text>
+  <path d="M1040 212 L1040 276 L880 276" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="1050" y="262" fill="#0F766E">renumber(追加)</text>
+  <path d="M230 236 L230 540" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="240" y="400" fill="#0F766E">data-controller(追加)</text>
+  <path d="M420 592 L500 592" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="460" y="584" fill="#0F766E" text-anchor="middle">PATCH</text>
+  <path d="M880 592 L1320 592 L1320 212" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="900" y="584" fill="#0F766E">reorder_questions(追加)</text>
+  <path d="M40 824 L90 824" fill="none" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text x="100" y="830" fill="#1F2937">変わらない</text>
+  <path d="M208 824 L258 824" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="268" y="830" fill="#1F2937">追加・変更</text>
+  <rect x="376" y="814" width="40" height="20" fill="#CCFBF1" stroke="#1F2937" stroke-width="1"/>
+  <text x="426" y="830" fill="#1F2937">新しいクラス</text>
+  <circle cx="562" cy="824" r="12" fill="#1F2937"/>
+  <text x="562" y="830" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="582" y="830" fill="#1F2937">変更点の番号</text>
+</svg>

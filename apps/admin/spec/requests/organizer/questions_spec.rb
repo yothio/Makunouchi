@@ -20,7 +20,7 @@ RSpec.describe "Organizer questions", type: :request do
     expect(response).to redirect_to(new_session_path)
   end
 
-  it "一覧は自分の問題だけを作成順に出す" do
+  it "一覧は自分の問題だけを並び順に出す" do
     sign_in_as organizer
 
     get organizer_questions_path
@@ -144,6 +144,95 @@ RSpec.describe "Organizer questions", type: :request do
     }.not_to change(Question, :count)
     expect(response).to have_http_status(:not_found)
     expect(other.reload.title).to eq "他の主催者の問題"
+  end
+
+  describe "並び替え" do
+    let(:from) { [ first_question.id, second_question.id ] }
+
+    def patch_order(params)
+      patch organizer_question_order_path, params: params, as: :json
+    end
+
+    it "新しい順番を送ると並びが変わり、一覧にも反映される" do
+      sign_in_as organizer
+
+      patch_order(from: from, to: from.reverse)
+      expect(response).to have_http_status(:no_content)
+
+      get organizer_questions_path
+      assert_select "li.question:first-child", text: /二人の出会いは？/
+    end
+
+    it "元の順番が今の順番と違えば 409 で、並びを変えない" do
+      sign_in_as organizer
+
+      patch_order(from: from.reverse, to: from)
+
+      expect(response).to have_http_status(:conflict)
+      expect(organizer.questions.ids).to eq from
+    end
+
+    it "他の主催者の問題を含むと 409" do
+      sign_in_as organizer
+
+      patch_order(from: [ others_question.id ], to: [ others_question.id ])
+
+      expect(response).to have_http_status(:conflict)
+    end
+
+    it "新しい順番が元の順番の並び替えでなければ 422 で、並びを変えない" do
+      sign_in_as organizer
+
+      [ from.take(1), from + [ others_question.id ], [ from.first, from.first ], %w[a b] ].each do |to|
+        patch_order(from: from, to: to)
+        expect(response).to have_http_status(:unprocessable_content), to.inspect
+      end
+      expect(organizer.questions.ids).to eq from
+    end
+
+    it "順番がなければ 400" do
+      sign_in_as organizer
+
+      patch_order(from: from)
+
+      expect(response).to have_http_status(:bad_request)
+    end
+
+    it "未ログインはログインへ" do
+      patch_order(from: from, to: from.reverse)
+
+      expect(response).to redirect_to(new_session_path)
+      expect(organizer.questions.ids).to eq from
+    end
+
+    it "一覧の各行に、名前の付いたつまみを出す" do
+      sign_in_as organizer
+
+      get organizer_questions_path
+
+      assert_select "li.question button.question__handle[type=button]", 2
+      assert_select "button.question__handle[aria-label=?]", "「二人の出会いは？」を並び替え"
+      assert_select "[role=status][data-sortable-target=status]", 1
+    end
+
+    it "つまみと操作の説明は、JS が動くまで隠す" do
+      sign_in_as organizer
+
+      get organizer_questions_path
+
+      assert_select ".question__handle[hidden]", 2
+      assert_select ".hint[hidden][data-sortable-target=hint]", 1
+    end
+
+    it "問題が 1 問だけなら、つまみを出さない" do
+      sign_in_as organizer
+      second_question.destroy!
+
+      get organizer_questions_path
+
+      assert_select "li.question", 1
+      assert_select ".question__handle", 0
+    end
   end
 
   it "システム管理者が入ると、自分の（空の）問題セットを見る" do

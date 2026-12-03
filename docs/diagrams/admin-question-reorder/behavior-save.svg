@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 580" width="1400" height="580" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="16">
+  <rect x="0" y="0" width="1400" height="580" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <text x="20" y="36" fill="#1F2937" font-size="20" font-weight="bold">条件ごとの挙動(軸: 並び替えを保存した結果)</text>
+  <text x="20" y="62" fill="#1F2937">変更前は並び替えの操作がない。保存中は次の並び替えを受け付けない</text>
+  <g data-box="列:今の順番が from と同じ">
+  <rect x="240" y="76" width="276" height="32" fill="#FFFFFF"/>
+  <text x="378" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">今の順番が from と同じ</text>
+  </g>
+  <g data-box="列:別の画面で変わっていた">
+  <rect x="528" y="76" width="276" height="32" fill="#FFFFFF"/>
+  <text x="666" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">別の画面で変わっていた</text>
+  </g>
+  <g data-box="列:不正な値">
+  <rect x="816" y="76" width="276" height="32" fill="#FFFFFF"/>
+  <text x="954" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">不正な値</text>
+  </g>
+  <g data-box="列:通信できない・未ログイン">
+  <rect x="1104" y="76" width="276" height="32" fill="#FFFFFF"/>
+  <text x="1242" y="98" fill="#1F2937" text-anchor="middle" font-weight="bold">通信できない・未ログイン</text>
+  </g>
+  <g data-box="行:変更前 画面">
+  <rect x="12" y="114" width="220" height="64" fill="#FFFFFF"/>
+  <text x="20" y="152" fill="#1F2937" font-weight="bold">変更前 画面</text>
+  </g>
+  <g data-box="変更前 画面:今の順番が from と同じ">
+  <rect x="240" y="114" width="276" height="64" fill="#F3F4F6"/>
+  <text x="252" y="152" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 画面:別の画面で変わっていた">
+  <rect x="528" y="114" width="276" height="64" fill="#F3F4F6"/>
+  <text x="540" y="152" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 画面:不正な値">
+  <rect x="816" y="114" width="276" height="64" fill="#F3F4F6"/>
+  <text x="828" y="152" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 画面:通信できない・未ログイン">
+  <rect x="1104" y="114" width="276" height="64" fill="#F3F4F6"/>
+  <text x="1116" y="152" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="行:変更前 データ(応答)">
+  <rect x="12" y="190" width="220" height="64" fill="#FFFFFF"/>
+  <text x="20" y="228" fill="#1F2937" font-weight="bold">変更前 データ(応答)</text>
+  </g>
+  <g data-box="変更前 データ(応答):今の順番が from と同じ">
+  <rect x="240" y="190" width="276" height="64" fill="#F3F4F6"/>
+  <text x="252" y="228" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 データ(応答):別の画面で変わっていた">
+  <rect x="528" y="190" width="276" height="64" fill="#F3F4F6"/>
+  <text x="540" y="228" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 データ(応答):不正な値">
+  <rect x="816" y="190" width="276" height="64" fill="#F3F4F6"/>
+  <text x="828" y="228" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="変更前 データ(応答):通信できない・未ログイン">
+  <rect x="1104" y="190" width="276" height="64" fill="#F3F4F6"/>
+  <text x="1116" y="228" fill="#1F2937">該当なし</text>
+  </g>
+  <g data-box="行:変更後 画面">
+  <rect x="12" y="282" width="220" height="136" fill="#FFFFFF"/>
+  <text x="20" y="356" fill="#1F2937" font-weight="bold">変更後 画面</text>
+  </g>
+  <circle cx="214" cy="350" r="12" fill="#1F2937"/>
+  <text x="214" y="356" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <g data-box="変更後 画面:今の順番が from と同じ">
+  <rect x="240" y="282" width="276" height="136" fill="#DCFCE7" stroke="#1F2937" stroke-width="3"/>
+  <text x="252" y="308" fill="#1F2937" font-weight="bold">意図通り</text>
+  <text x="252" y="332" fill="#1F2937">「並び順を保存しました。」</text>
+  </g>
+  <g data-box="変更後 画面:別の画面で変わっていた">
+  <rect x="528" y="282" width="276" height="136" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="540" y="308" fill="#1F2937">元の順番に戻す。</text>
+  <text x="540" y="332" fill="#1F2937">「ほかの画面で質問が</text>
+  <text x="540" y="356" fill="#1F2937">変わったため、並び順を保存</text>
+  <text x="540" y="380" fill="#1F2937">できませんでした。ページを</text>
+  <text x="540" y="404" fill="#1F2937">読み込み直してください。」</text>
+  </g>
+  <g data-box="変更後 画面:不正な値">
+  <rect x="816" y="282" width="276" height="136" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="828" y="308" fill="#1F2937">元の順番に戻す。</text>
+  <text x="828" y="332" fill="#1F2937">「並び順を保存できません</text>
+  <text x="828" y="356" fill="#1F2937">でした。ページを読み込み</text>
+  <text x="828" y="380" fill="#1F2937">直してください。」</text>
+  </g>
+  <g data-box="変更後 画面:通信できない・未ログイン">
+  <rect x="1104" y="282" width="276" height="136" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="1116" y="308" fill="#1F2937">元の順番に戻す。</text>
+  <text x="1116" y="332" fill="#1F2937">「並び順を保存できません</text>
+  <text x="1116" y="356" fill="#1F2937">でした。ページを読み込み</text>
+  <text x="1116" y="380" fill="#1F2937">直してください。」</text>
+  </g>
+  <g data-box="行:変更後 データ(応答)">
+  <rect x="12" y="430" width="220" height="88" fill="#FFFFFF"/>
+  <text x="20" y="480" fill="#1F2937" font-weight="bold">変更後 データ(応答)</text>
+  </g>
+  <circle cx="214" cy="474" r="12" fill="#1F2937"/>
+  <text x="214" y="480" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <g data-box="変更後 データ(応答):今の順番が from と同じ">
+  <rect x="240" y="430" width="276" height="88" fill="#DCFCE7" stroke="#1F2937" stroke-width="3"/>
+  <text x="252" y="456" fill="#1F2937" font-weight="bold">意図通り</text>
+  <text x="252" y="480" fill="#1F2937">to の順に保存(204)</text>
+  </g>
+  <g data-box="変更後 データ(応答):別の画面で変わっていた">
+  <rect x="528" y="430" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="540" y="456" fill="#1F2937">更新しない(409)。</text>
+  <text x="540" y="480" fill="#1F2937">他人の質問を含む場合も同じ</text>
+  </g>
+  <g data-box="変更後 データ(応答):不正な値">
+  <rect x="816" y="430" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="828" y="456" fill="#1F2937">更新しない。並び替えでない・</text>
+  <text x="828" y="480" fill="#1F2937">整数でない値は 422、</text>
+  <text x="828" y="504" fill="#1F2937">配列がなければ 400</text>
+  </g>
+  <g data-box="変更後 データ(応答):通信できない・未ログイン">
+  <rect x="1104" y="430" width="276" height="88" fill="#F3F4F6" stroke="#1F2937" stroke-width="3"/>
+  <text x="1116" y="456" fill="#1F2937">未ログインは更新しない。</text>
+  <text x="1116" y="480" fill="#1F2937">応答がないとき(10 秒)は、</text>
+  <text x="1116" y="504" fill="#1F2937">保存済みのことがある</text>
+  </g>
+  <rect x="20" y="542" width="40" height="20" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="1"/>
+  <text x="70" y="558" fill="#1F2937">意図通り</text>
+  <rect x="162" y="542" width="40" height="20" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1"/>
+  <text x="212" y="558" fill="#1F2937">それ以外・該当なし</text>
+  <rect x="384" y="542" width="40" height="20" fill="#FFFFFF" stroke="#1F2937" stroke-width="3"/>
+  <text x="434" y="558" fill="#1F2937">変更前から内容が変わったセル</text>
+  <circle cx="698" cy="552" r="12" fill="#1F2937"/>
+  <text x="698" y="558" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n</text>
+  <text x="718" y="558" fill="#1F2937">変更点の番号</text>
+</svg>

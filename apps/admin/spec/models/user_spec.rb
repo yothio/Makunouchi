@@ -54,4 +54,44 @@ RSpec.describe User, type: :model do
     expect(User.authenticate_by(email: user.email, password: "password12345")).to eq user
     expect(User.authenticate_by(email: user.email, password: "wrong")).to be_nil
   end
+
+  describe "#reorder_questions" do
+    let(:user) { create(:user) }
+    let(:ids) { create_list(:question, 4, user: user).map(&:id) }
+
+    def current_ids = user.questions.reload.ids
+
+    it "元の順番が今の順番と同じなら、新しい順番にする" do
+      to = ids.values_at(3, 0, 2, 1)
+
+      expect(user.reorder_questions(from: ids, to: to)).to be true
+      expect(current_ids).to eq to
+      expect(user.questions.map(&:position)).to eq [ 1, 2, 3, 4 ]
+    end
+
+    it "別の画面で並び替え済みなら、変えない" do
+      moved = ids.reverse
+      user.reorder_questions(from: ids, to: moved)
+
+      expect(user.reorder_questions(from: ids, to: ids.rotate)).to be false
+      expect(current_ids).to eq moved
+    end
+
+    it "別の画面で追加・削除済みなら、変えない" do
+      before = ids
+      added = create(:question, user: user)
+      expect(user.reorder_questions(from: before, to: before.reverse)).to be false
+
+      Question.find(before.first).destroy!
+      expect(user.reorder_questions(from: before + [ added.id ], to: [ added.id ] + before)).to be false
+      expect(current_ids).to eq before.drop(1) + [ added.id ]
+    end
+
+    it "他のユーザーの問題は並び替えられない" do
+      others = create_list(:question, 2, user: create(:user))
+
+      expect(user.reorder_questions(from: others.map(&:id), to: others.reverse.map(&:id))).to be false
+      expect(others.first.user.questions.to_a).to eq others
+    end
+  end
 end
