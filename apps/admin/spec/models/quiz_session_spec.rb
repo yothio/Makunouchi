@@ -63,6 +63,19 @@ RSpec.describe QuizSession, type: :model do
     expect(session.quiz_snapshot.size).to eq 5
   end
 
+  it "スナップショットは並び替えた順になり、あとで並び替えても作成済みの開催回は変わらない" do
+    user = create(:user)
+    questions = %w[1 2 3 4 5].map { |title| create(:question, user: user, title: title) }
+    ids = questions.map(&:id)
+    user.reorder_questions(from: ids, to: ids.rotate(-1))
+
+    session = QuizSession.prepare(user: user.reload, title: "本番")
+    session.save!
+    user.reorder_questions(from: ids.rotate(-1), to: ids)
+
+    expect(session.reload.quiz_snapshot.pluck("title")).to eq %w[5 1 2 3 4]
+  end
+
   it "画像つきの問題は blob の key をスナップショットに持つ" do
     user = organizer_with(5)
     question = user.questions.first

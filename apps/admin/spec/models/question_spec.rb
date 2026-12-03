@@ -76,15 +76,47 @@ RSpec.describe Question, type: :model do
     (0..3).each { |i| expect(build(:question, correct_index: i)).to be_valid }
   end
 
-  it "配点と並び順のカラムは持たない" do
-    expect(%w[points position topN top_n] & Question.column_names).to be_empty
+  it "配点のカラムは持たない" do
+    expect(%w[points topN top_n] & Question.column_names).to be_empty
   end
 
-  it "出題順は作成順（id 昇順）" do
-    user = create(:user)
-    created = create_list(:question, 3, user: user)
+  describe "並び順" do
+    let(:user) { create(:user) }
+    let!(:questions) { %w[1 2 3 4].map { |title| create(:question, user: user, title: title) } }
 
-    expect(user.questions.to_a).to eq created
+    def titles = user.questions.reload.map(&:title)
+    def positions = user.questions.reload.map(&:position)
+
+    it "新しい問題は、並び替えたあとでも末尾に入る" do
+      user.reorder_questions(from: questions.map(&:id), to: questions.reverse.map(&:id))
+      create(:question, user: user, title: "5")
+
+      expect(titles).to eq %w[4 3 2 1 5]
+      expect(positions).to eq [ 1, 2, 3, 4, 5 ]
+    end
+
+    it "削除すると後ろを詰める" do
+      questions[1].destroy!
+
+      expect(titles).to eq %w[1 3 4]
+      expect(positions).to eq [ 1, 2, 3 ]
+    end
+
+    it "削除しても、他のユーザーの問題の並びは変わらない" do
+      other = create(:user)
+      others = create_list(:question, 3, user: other)
+
+      questions[0].destroy!
+
+      expect(other.questions.reload.to_a).to eq others
+      expect(other.questions.map(&:position)).to eq [ 1, 2, 3 ]
+    end
+
+    it "ユーザーを削除すると問題もすべて消える" do
+      user.destroy!
+
+      expect(Question.where(user_id: user.id)).to be_empty
+    end
   end
 
   it "画像は任意で、png / jpeg / webp / gif だけ" do

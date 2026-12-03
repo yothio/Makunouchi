@@ -312,9 +312,21 @@ input:focus-visible {
   border-bottom: 1px solid var(--color-border);
 }
 
+.sortable {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.sortable__status {
+  min-height: 1.5em;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
 .questions {
   display: grid;
   gap: var(--space-3);
+  counter-reset: question;
 }
 
 .question {
@@ -328,6 +340,34 @@ input:focus-visible {
   border-radius: var(--radius);
 }
 
+.question__main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.question__handle {
+  flex: none;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--color-text-muted);
+  font: inherit;
+  cursor: grab;
+  touch-action: none;
+}
+
+.question__handle[hidden] {
+  display: none;
+}
+
+.question.sortable-ghost {
+  opacity: 0.4;
+}
+
 .question__body {
   min-width: 0;
   overflow-wrap: anywhere;
@@ -335,6 +375,17 @@ input:focus-visible {
 
 .question__title {
   font-weight: 600;
+}
+
+.question__body::before {
+  content: counter(question) ". ";
+  counter-increment: question;
+}
+
+/* ドラッグ中に指やマウスに付いてくる複製。一覧の末尾に入るので、番号を数えない。 */
+.question.sortable-fallback .question__body::before {
+  content: none;
+  counter-increment: none;
 }
 
 .question__answer {

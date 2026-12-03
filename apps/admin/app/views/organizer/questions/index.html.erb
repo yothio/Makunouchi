@@ -6,19 +6,34 @@
   </div>
 
   <% if @questions.any? %>
-    <ol class="questions">
-      <% @questions.each do |question| %>
-        <li class="question">
-          <div class="question__body">
-            <%= link_to question.title, edit_organizer_question_path(question), class: "question__title" %>
-            <span class="question__answer">（正解: <%= %w[A B C D][question.correct_index] %>）</span>
-          </div>
-          <%= button_to "削除", organizer_question_path(question), method: :delete,
-                class: "btn btn--danger btn--small",
-                form: { data: { turbo_confirm: "この問題を削除しますか？" } } %>
-        </li>
+    <div class="sortable" data-controller="sortable" data-sortable-url-value="<%= organizer_question_order_path %>">
+      <% if @questions.many? %>
+        <p class="hint">左端のつまみをドラッグするか、つまみを選んで ↑ / ↓ キーを押すと並び替えられます。この順番が、次に作る開催回の出題順になります。</p>
       <% end %>
-    </ol>
+      <p class="sortable__status" role="status" data-sortable-target="status"></p>
+      <ol class="questions" data-sortable-target="list">
+        <% @questions.each do |question| %>
+          <%= tag.li class: "question", data: { sortable_target: "item", question_id: question.id } do %>
+            <div class="question__main">
+              <% if @questions.many? %>
+                <%# JS が動くときだけ sortable_controller.js が表示する %>
+                <%= tag.button "⠿", type: "button", class: "question__handle", hidden: true,
+                      aria: { label: "「#{question.title}」を並び替え" },
+                      data: { sortable_target: "handle",
+                              action: "keydown.up->sortable#moveUp keydown.down->sortable#moveDown" } %>
+              <% end %>
+              <div class="question__body">
+                <%= link_to question.title, edit_organizer_question_path(question), class: "question__title" %>
+                <span class="question__answer">（正解: <%= %w[A B C D][question.correct_index] %>）</span>
+              </div>
+            </div>
+            <%= button_to "削除", organizer_question_path(question), method: :delete,
+                  class: "btn btn--danger btn--small",
+                  form: { data: { turbo_confirm: "この問題を削除しますか？" } } %>
+          <% end %>
+        <% end %>
+      </ol>
+    </div>
   <% else %>
     <p class="empty card">まだ質問解答がありません。「新規作成」から追加してください。</p>
   <% end %>

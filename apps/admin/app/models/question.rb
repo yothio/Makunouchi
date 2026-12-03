@@ -17,11 +17,39 @@ class Question < ApplicationRecord
   validate :image_is_acceptable
   validate :choices_are_distinct
 
+  before_create :append_to_list
+  # 行の削除より先にロックする。User#reorder_questions と同じ順（ユーザー → 問題）でないとデッドロックする。
+  before_destroy :lock_list, unless: :destroyed_by_association
+  after_destroy :close_gap, unless: :destroyed_by_association
+
+  def self.renumber(ids)
+    ids.each.with_index(1) do |id, number|
+      where(id: id).where.not(position: number).update_all(position: number)
+    end
+  end
+
   def choices
     CHOICE_COLUMNS.map { |column| self[column] }
   end
 
   private
+
+  def list
+    Question.where(user_id: user_id).order(:position, :id)
+  end
+
+  def lock_list
+    User.lock.find(user_id)
+  end
+
+  def append_to_list
+    lock_list
+    self.position = list.maximum(:position).to_i + 1
+  end
+
+  def close_gap
+    Question.renumber(list.ids)
+  end
 
   # 1 つの問題の中で同じ文言の選択肢は入力エラー（前後の空白は normalizes で取り除いてある）。
   def choices_are_distinct
